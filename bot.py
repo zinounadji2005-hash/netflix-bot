@@ -230,6 +230,29 @@ def list_cookie_files(folder: Path) -> list[Path]:
     return sorted(files, key=lambda p: (p.name.lower(), p.name))
 
 
+def user_subdir(base: Path, user_id: int | None) -> Path:
+    """Per-user folder: cookies_used/<user_id>/ — used/failed are private per user.
+
+    The ready queue stays shared (single folder) so a file taken by one user
+    disappears for everyone else; used/failed are split per user so each one
+    sees only their own counts.
+    """
+    if user_id is None:
+        return base
+    return base / str(int(user_id))
+
+
+def count_files_recursive(folder: Path) -> int:
+    """Count .txt/.json files in folder and all of its (per-user) subfolders."""
+    if not folder.exists():
+        return 0
+    return sum(
+        1
+        for item in folder.rglob("*")
+        if item.is_file() and item.suffix.lower() in SUPPORTED_EXTENSIONS
+    )
+
+
 def unique_path(dest_dir: Path, name: str) -> Path:
     """Return a non-existing target path inside dest_dir for `name`."""
     dest_dir.mkdir(parents=True, exist_ok=True)
@@ -788,24 +811,26 @@ def _safe_move(src: Path, dest_dir: Path) -> tuple[bool, str]:
         return False, str(exc)
 
 
-def process_one_file(path: Path) -> dict[str, Any]:
+def process_one_file(path: Path, user_id: int | None = None) -> dict[str, Any]:
     """Process a single cookie file.
 
     Returns a dict with a `state` key:
-      * "ok"       — token generated, file moved to cookies_used/
-      * "rejected" — file moved to cookies_failed/, caller may continue
+      * "ok"       — token generated, moved to cookies_used/<user_id>/
+      * "rejected" — moved to cookies_failed/<user_id>/, caller may continue
       * "stopped"  — network/IO problem, file stays where it is, stop the loop
     """
     ensure_directories()
     filename = path.name
     note = ""
+    used_dir = user_subdir(USED_DIR, user_id)
+    failed_dir = user_subdir(FAILED_DIR, user_id)
 
     # 1) Read + parse
     try:
         content = read_text_with_fallback(path)
         cookie_dict, note = parse_cookie_file_content(content)
     except Exception as exc:  # noqa: BLE001
-        moved, move_err = _safe_move(path, FAILED_DIR)
+        moved, move_err = _safe_move(path, failed_dir)
         if not moved:
             return {
                 "state": "stopped",
@@ -822,7 +847,7 @@ def process_one_file(path: Path) -> dict[str, Any]:
 
     # 2) Required cookie present?
     if not cookie_dict.get(REQUIRED_COOKIE):
-        moved, move_err = _safe_move(path, FAILED_DIR)
+        moved, move_err = _safe_move(path, failed_dir)
         if not moved:
             return {
                 "state": "stopped",
@@ -841,7 +866,7 @@ def process_one_file(path: Path) -> dict[str, Any]:
     try:
         token, expires = fetch_nftoken(cookie_dict)
     except CookieRejectedError as exc:
-        moved, move_err = _safe_move(path, FAILED_DIR)
+        moved, move_err = _safe_move(path, failed_dir)
         if not moved:
             return {
                 "state": "stopped",
@@ -876,7 +901,7 @@ def process_one_file(path: Path) -> dict[str, Any]:
     expiry_str = format_expiry(expires)
 
     try:
-        move_with_collision_handling(path, USED_DIR)
+        move_with_collision_handling(path, used_dir)
     except Exception as exc:  # noqa: BLE001
         return {
             "state": "stopped",
@@ -908,10 +933,12 @@ def process_one_file(path: Path) -> dict[str, Any]:
     }
 
 
-def process_queue() -> dict[str, Any]:
+def process_queue(user_id: int | None = None) -> dict[str, Any]:
     """Process cookies_ready/ until one success or the queue stops.
 
     Mirrors the desktop worker: skip rejected files, stop on network errors.
+    The queue folder is shared — the file a user takes leaves the queue for
+    every other user. used/failed results are stored under the user's folder.
     """
     ensure_directories()
     skipped = 0
@@ -920,7 +947,7 @@ def process_queue() -> dict[str, Any]:
         if not queued:
             return {"state": "empty", "skipped": skipped}
 
-        result = process_one_file(queued[0])
+        result = process_one_file(queued[0], user_id)
         state = result.get("state")
 
         if state == "rejected":
@@ -1152,9 +1179,10 @@ PROCESS_LOCK = asyncio.Lock()
 async def run_queue_job(update: Update, status_message) -> None:
     """Run the queue worker in a thread, spend a point on success, report."""
     user = update.effective_user
+    uid = user.id if user is not None else None
     async with PROCESS_LOCK:
         try:
-            result = await asyncio.to_thread(process_queue)
+            result = await asyncio.to_thread(process_queue, uid)
         except Exception as exc:  # noqa: BLE001
             await edit_status(status_message, f"⚠️ <b>خطأ:</b> {esc(exc)}")
             return
@@ -1166,9 +1194,10 @@ async def run_queue_job(update: Update, status_message) -> None:
 async def run_single_file_job(update: Update, status_message, path: Path) -> None:
     """Process one specific file in a thread, spend a point on success, report."""
     user = update.effective_user
+    uid = user.id if user is not None else None
     async with PROCESS_LOCK:
         try:
-            result = await asyncio.to_thread(process_one_file, path)
+            result = await asyncio.to_thread(process_one_file, path, uid)
         except Exception as exc:  # noqa: BLE001
             await edit_status(status_message, f"⚠️ <b>خطأ:</b> {esc(exc)}")
             return
@@ -1314,15 +1343,17 @@ async def cmd_id(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 
 async def cmd_stats(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     ensure_directories()
+    user = update.effective_user
+    uid = user.id if user is not None else None
     ready = len(list_cookie_files(READY_DIR))
-    used = len(list_cookie_files(USED_DIR))
-    failed = len(list_cookie_files(FAILED_DIR))
+    used = len(list_cookie_files(user_subdir(USED_DIR, uid)))
+    failed = len(list_cookie_files(user_subdir(FAILED_DIR, uid)))
     balance = user_points(update)
     text = (
         "📊 <b>إحصائيات الطابور</b>\n\n"
         f"🟢 جاهزة (<code>cookies_ready/</code>): <b>{ready}</b>\n"
-        f"🔵 مستخدمة (<code>cookies_used/</code>): <b>{used}</b>\n"
-        f"🔴 فاشلة (<code>cookies_failed/</code>): <b>{failed}</b>\n\n"
+        f"🔵 مستخدمة (خاصة بك): <b>{used}</b>\n"
+        f"🔴 فاشلة (خاصة بك): <b>{failed}</b>\n\n"
         f"🪙 رصيد نقاطك: <b>{balance}</b> نقطة"
     )
     await reply(update, text, parse_mode=ParseMode.HTML, reply_markup=MAIN_KEYBOARD)

@@ -43,6 +43,7 @@ from bot import (
     DEFAULT_POINTS,
     READY_DIR,
     SUPPORTED_EXTENSIONS,
+    count_files_recursive,
     decode_bytes_with_fallback,
     ensure_directories,
     esc,
@@ -293,8 +294,8 @@ async def cmd_queue(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     ready = list_cookie_files(READY_DIR)
     counts = (
         f"🟢 جاهزة: <b>{len(ready)}</b>\n"
-        f"🔵 مستخدمة: <b>{len(list_cookie_files(READY_DIR.parent / 'cookies_used'))}</b>\n"
-        f"🔴 فاشلة: <b>{len(list_cookie_files(READY_DIR.parent / 'cookies_failed'))}</b>"
+        f"🔵 مستخدمة (كل المستخدمين): <b>{count_files_recursive(READY_DIR.parent / 'cookies_used')}</b>\n"
+        f"🔴 فاشلة (كل المستخدمين): <b>{count_files_recursive(READY_DIR.parent / 'cookies_failed')}</b>"
     )
     if not ready:
         await reply(
