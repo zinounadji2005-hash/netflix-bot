@@ -74,7 +74,6 @@ DEV_USERNAME = "zn615"                     # معرّف المطور
 DEV_URL = f"https://t.me/{DEV_USERNAME}"
 
 MAX_NOTE_LEN = 300          # أقصى طول للملاحظة المعروضة
-MAX_QUEUE_LIST = 25         # أقصى عدد ملفات يُعرض في /queue
 
 # ===========================================================================
 # محرّك Netflix iOS API (مطابق للأصل)
@@ -968,7 +967,6 @@ HELP_TEXT = """ℹ️ <b>أوامر البوت</b>
 /ref — رابط الدعوة الخاص بك ومكافآتك
 /next — توليد رابط من الملف التالي في الطابور
 /stats — إحصائيات الطابور ورصيد نقاطك
-/queue — عرض الملفات المنتظرة
 /id — عرض معرّفك ورصيدك
 /help — هذه الرسالة
 
@@ -992,7 +990,6 @@ MAIN_KEYBOARD = InlineKeyboardMarkup(
             InlineKeyboardButton("🔗 الرابط التالي", callback_data="next"),
             InlineKeyboardButton("📊 الإحصائيات", callback_data="stats"),
         ],
-        [InlineKeyboardButton("🧾 قائمة الانتظار", callback_data="queue")],
         [InlineKeyboardButton("ℹ️ المساعدة", callback_data="help")],
     ]
 )
@@ -1359,28 +1356,6 @@ async def cmd_stats(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     await reply(update, text, parse_mode=ParseMode.HTML, reply_markup=MAIN_KEYBOARD)
 
 
-async def cmd_queue(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
-    ensure_directories()
-    files = list_cookie_files(READY_DIR)
-    if not files:
-        await reply(
-            update,
-            "🟡 <b>طابور الانتظار فارغ</b> — لا توجد ملفات في <code>cookies_ready/</code>.",
-            parse_mode=ParseMode.HTML,
-        )
-        return
-
-    shown = files[:MAX_QUEUE_LIST]
-    listing = "\n".join(f"{i}. <code>{esc(p.name)}</code>" for i, p in enumerate(shown, 1))
-    more = (
-        f"\n… و<b>{len(files) - MAX_QUEUE_LIST}</b> ملف آخر."
-        if len(files) > MAX_QUEUE_LIST
-        else ""
-    )
-    text = f"🧾 <b>في الانتظار ({len(files)} ملف):</b>\n\n{listing}{more}"
-    await reply(update, text, parse_mode=ParseMode.HTML, reply_markup=MAIN_KEYBOARD)
-
-
 async def cmd_next(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     if not await ensure_points_or_block(update):
         return
@@ -1419,8 +1394,6 @@ async def on_button(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         await cmd_next(update, context)
     elif data == "stats":
         await cmd_stats(update, context)
-    elif data == "queue":
-        await cmd_queue(update, context)
     elif data == "help":
         await reply(update, HELP_TEXT, parse_mode=ParseMode.HTML)
 
@@ -1527,7 +1500,6 @@ def build_application() -> Application:
     app.add_handler(CommandHandler("help", cmd_help))
     app.add_handler(CommandHandler("id", cmd_id))
     app.add_handler(CommandHandler("stats", cmd_stats))
-    app.add_handler(CommandHandler("queue", cmd_queue))
     app.add_handler(CommandHandler("next", cmd_next))
 
     app.add_handler(CallbackQueryHandler(on_button))
