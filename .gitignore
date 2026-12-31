@@ -6,6 +6,9 @@ input.txt
 nf-token-generator.py
 .env
 
-cookies_ready/
-cookies_used/
-cookies_failed/
+cookies_ready/*
+!cookies_ready/.gitkeep
+cookies_used/*
+!cookies_used/.gitkeep
+cookies_failed/*
+!cookies_failed/.gitkeep
