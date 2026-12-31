@@ -38,7 +38,14 @@ from pathlib import Path
 from typing import Any
 
 import requests
-from telegram import InlineKeyboardButton, InlineKeyboardMarkup, LinkPreviewOptions, Update
+from telegram import (
+    InlineKeyboardButton,
+    InlineKeyboardMarkup,
+    KeyboardButton,
+    LinkPreviewOptions,
+    ReplyKeyboardMarkup,
+    Update,
+)
 from telegram.constants import ParseMode
 from telegram.ext import (
     Application,
@@ -990,9 +997,30 @@ MAIN_KEYBOARD = InlineKeyboardMarkup(
             InlineKeyboardButton("🔗 الرابط التالي", callback_data="next"),
             InlineKeyboardButton("📊 الإحصائيات", callback_data="stats"),
         ],
+        [InlineKeyboardButton("🎁 دعوة أصدقاء", callback_data="ref")],
         [InlineKeyboardButton("ℹ️ المساعدة", callback_data="help")],
     ]
 )
+
+# المينيو الدائم أسفل الشاشة (يظهر مع كل رسالة حتى يُخفاه المستخدم)
+MAIN_MENU = ReplyKeyboardMarkup(
+    [
+        [KeyboardButton("🔗 رابط جديد"), KeyboardButton("📊 الإحصائيات")],
+        [KeyboardButton("🎁 دعوة أصدقاء"), KeyboardButton("🪙 رصيدي")],
+        [KeyboardButton("ℹ️ المساعدة")],
+    ],
+    resize_keyboard=True,
+    is_persistent=True,
+)
+
+# نص الزر ← الأمر المقابل (تُعالج في on_text)
+MENU_LABELS = {
+    "🔗 رابط جديد": "next",
+    "📊 الإحصائيات": "stats",
+    "🎁 دعوة أصدقاء": "ref",
+    "🪙 رصيدي": "id",
+    "ℹ️ المساعدة": "help",
+}
 
 
 def esc(value: Any) -> str:
@@ -1284,6 +1312,12 @@ async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     )
     keyboard = EXHAUSTED_KEYBOARD if balance <= 0 else MAIN_KEYBOARD
     await reply(update, text, parse_mode=ParseMode.HTML, reply_markup=keyboard)
+    await reply(
+        update,
+        "👇 <b>القائمة السريعة</b> — اختر من الأزرار أسفل الشاشة:",
+        parse_mode=ParseMode.HTML,
+        reply_markup=MAIN_MENU,
+    )
 
 
 async def cmd_ref(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -1394,6 +1428,8 @@ async def on_button(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         await cmd_next(update, context)
     elif data == "stats":
         await cmd_stats(update, context)
+    elif data == "ref":
+        await cmd_ref(update, context)
     elif data == "help":
         await reply(update, HELP_TEXT, parse_mode=ParseMode.HTML)
 
@@ -1460,6 +1496,25 @@ async def on_document(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
 
 async def on_text(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     text = update.message.text or ""
+
+    # أزرار المينيو الدائم أسفل الشاشة
+    action = MENU_LABELS.get(text.strip())
+    if action == "next":
+        await cmd_next(update, context)
+        return
+    if action == "stats":
+        await cmd_stats(update, context)
+        return
+    if action == "ref":
+        await cmd_ref(update, context)
+        return
+    if action == "id":
+        await cmd_id(update, context)
+        return
+    if action == "help":
+        await cmd_help(update, context)
+        return
+
     if not looks_like_cookie_text(text):
         await reply(
             update,
@@ -1536,4 +1591,16 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    # شغّل البوتين معاً (الأساسي + بوت المطور) في نفس العملية،
+    # حتى لو كان أمر التشغيل على السيرفر هو python bot.py.
+    # إن تعذّر تحميل البوت الإداري، شغّل البوت الأساسي وحده.
+    try:
+        import run_both
+    except Exception as exc:  # noqa: BLE001
+        print(
+            f"[BOOT] admin bot unavailable ({exc}); starting main bot only",
+            flush=True,
+        )
+        main()
+    else:
+        raise SystemExit(run_both.main())
