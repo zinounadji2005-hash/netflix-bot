@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: srpaulo2088@gmail.com
+– Verified: false
+– Profile: Paulo
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: Admin @logsETH
+
+.netflix.com	TRUE	/	FALSE	1811698664	OptanonAlertBoxClosed	2026-05-30T17:37:44.980Z
+.netflix.com	TRUE	/	FALSE	1811698673	nfvdid	BQFmAAEBEL7FZbjCt8XrckVzWqPq45lgWGA6kfwd8qirTrjvAKpTjYA5dYZelZq_En0ETi6bd629zDrNHvGSLjytmqUBI8I6NG-EfF7GhGQdS4o1nBBW7aiyj57yNq-_7ntTYP4RkyZnC6ucGXmyzn762wACFRV5
+.netflix.com	TRUE	/	TRUE	1816514955	NetflixId	ct=BgjHlOvcAxLyA26u82CovBOimSk_anEi2XBm0Rpqk1PQS0uly1-CW46kiDFEexXoI7WbEAvR1agg5DY_DGtKRBITT7T8ac1AKBKJGIRlduzzfLYr7xlwjUCkYRrqqkF1JOsxW9YI5a0ywDxxuDZmPoVSTCgwGdQHPwAimVMjTFzMOkOOrJljfwk4wDNrFcEDsMsjXFu0IfIF-73ys51QjFBYYevQwMbY74QolLgYH7pf-_5PhT9cnb06skt-zxYis-h_iK3vjPY73c484Gf77TwQMmWQibbDdptC6uu2-rtcJmx4__P-GXcyi9dLCBbxf7PQii1HYeeRRNHT1GH8Bdr9Pda7xUfbBO59mZtP1uidIr7oMf1pxnZDF_H2wGl7giQ9cjhf04iMAEOdBPEn6onwP3Nm1zqiGIh-ev4pLtMFsYyrabEMaWM-9t1qDeqQ1K4ufcZ6FUPWGP9088o2kIEJSV93vupxN3ERSP8DEmYWM0jaX2PvRJ2-avUGpz63tELouODQmMv8CjaMhc0fbjpIFeNKTuDdxpRB0Ixl-3I5Qslv52bMbfzoIux4_N8sM4IRNNwOBJ1sYF8MqFmrFno7WyRksS1_FT4K8WHGyoAmfaPXNuTWZM31Qs6oyVgbfg3QGQyGqse1gDyeUdEc59EIm3dSglFmtbPi3hgGIg4KDNIicyDggkG5GCAOkw..&ch=AQEAEAABABSbNIDHRfoXNBwyQYWjXgSoa7Q4zwlSsBU.&v=3&pg=HHK4OQ3V6RGT3B7JJGRX4VR53M
+.netflix.com	TRUE	/	FALSE	1816514958	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Jul+25+2026+08:29:18+GMT-0300+(Hora+padrão+de+Brasília)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=276a12b4-eba9-41fd-8239-c6f7d06a5088&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&fclco=&intType=3&crTime=1780162665506&geolocation=BR;BA&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1816514955	SecureNetflixId	v=3&mac=AQEAEQABABQdbCUGwKNKhJtSW-jcC9XhhWo2r53pndg.&dt=1784978960636
+.netflix.com	TRUE	/	TRUE	1819538957	nap	BgjHvOvcAxJJKkcYH8LxeC6rk9h6ttj-UkZIjIY9SbmuRrBzJhExoFQsyScgNCLZBDfBNxuufYy82c730MLvHTlFTYld8qzPUb3t3zcXVrW1bBgGIg4KDDYNuk7nxx993nQ2Ig..
+.netflix.com	TRUE	/	FALSE	1828170022	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828170022	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828170022	pas	{"supplementals":{"muted":true}}

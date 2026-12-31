@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: felipekavon@gmail.com
+– Verified: false
+– Profile: Felipe
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (MASTERCARD 9842)
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	FALSE	1827952640	OptanonAlertBoxClosed	2026-12-04T20:37:20.011Z
+.netflix.com	TRUE	/	TRUE	1827952674	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKjA4gj7feAornRrTLfnklJYTiqfkHWCePJhSjnC8vRewJ_EM95fQC24Tk-ksgxBDBDI1Ny2aRKOXktTARegQiHKTaQv7VYHwM-JAcc1-UW6Ay-_aSnyMkQHMsCB1LTC3FPnnBBkl4EshKTtAGuR7SA8im2rXjylZb5Ef2q1m1ahZXng-P8S8Rpl2I58hXBw6tmxglxNpRYI43j20okxbxqvnRUMJ2-xmLekIoc7rTuSKHLw-f96d5VmZzSlf9oK37gq_pDU1zT4SAsjQP-pYwggpjV2yamcuJiHQHIg8D7_Ooc0krCqu1Bb1vXfHb-496JzU2_u7VStenjMqM_8pW5ZQaXHuQpN_dBE2OMNKyGTE6izOyaXQ_QpnhyVLKiF8Bo6tZiS3J7qebnDaq2zqEU6bl525UwIoQqCJMzGFlzQ-l-kKLX2xxFOGcyGItEo9vyjpwqTQTTaNVoepSDG4cd_2XVPQDb2Zgj9Ri6oUKEzTAHw4J0ybtEGXL36jSX3Pnoj_OYuxNTYw-KWUSg_mDpVdqV5K-vkRvgD2osF21kI8fN1iaDGAYiDgoMhuoLMTH5ezswtNqo%26pg%3DNB7HODOITFF6RJSLSWEJNHZEUA%26ch%3DAQEAEAABABSOTt_Iw0zdOGsQrd_PTI_-L1JpElSdj04.
+.netflix.com	TRUE	/	TRUE	1827952674	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTHv1bRmzqhlxN9MQ-D7mTp0LzPKr2plUQ.%26dt%3D1796416674477
+.netflix.com	TRUE	/	FALSE	1827952674	nfvdid	BQFmAAEBEOpkm_BM-qarhsOAzJce6vZguWJYkHxsvzJ5bU3wcJcMmJ-E_sKRPSTHNYAixGgQ3Z6yNb3OjNw_GHpbcxUVcpr5A3IclqyEnoBr5SlYBEzl-aGAIL0mSTcbdY95UWWLqEQFzgkhFyqGXbp83QcakAAm
+.netflix.com	TRUE	/	FALSE	1827952893	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Dec+04+2026+17%3A41%3A33+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=350bfbbb-c2f4-4dce-a4a7-f8569f2aaac7&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1796416640427&AwaitingReconsent=false&fclco=&lastConsentTs=1796416640&intType=3&geolocation=BR%3BPR
+.netflix.com	TRUE	/	FALSE	1804192893	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804192893	netflix-sans-normal-3-loaded	true

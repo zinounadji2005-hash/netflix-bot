@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: noah.mitts@gmail.com
+– Verified: false
+– Profile: Noah
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: US
+– Payments: 1 | CC (VISA 0366)
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1828268932	memclid	801223af-e27a-4ab3-afd6-07c807c3269b
+.netflix.com	TRUE	/	FALSE	1828268932	nfvdid	BQFmAAEBEHQ_xODr1Xwrb3MdomHHhh9g6YUWSCAaSsY8InWGBhgi_sF4fsp2FoC7lNYdQDa8Xbboc6wMnBEA95p_W7mvFqmzrfktXIMFSxTi94VnJGV1NegVRpb-8CPwrZPSfKtxtFVN2yBjM_POdv_qYtrFPudk
+.netflix.com	TRUE	/	FALSE	1828268932	pas	{"supplementals":{"muted":false}}
+.netflix.com	TRUE	/	TRUE	1828268932	SecureNetflixId	v=2&mac=AQEAEQABABTJ6H-wzLReTmF_t_cVBI0JN_RgUiViHd8.&dt=1642375294452
+.netflix.com	TRUE	/	TRUE	1828268932	NetflixId	ct=BQAOAAEBEGYa0lBp5BSb3K-PUugQdgqCQMpKcOAqPvFUJuvSevbJ2RqS6jo0Y4gaGt5SIq0SZcA0u6gihn4BsH7RvDmzpGU9TFwqVV2Ja23Xxwje7FLGEpyFK2kSfCDVrykkUUieOUtiq-P5nNFRzkN4kOmR7xapn1B9cdq5ZJM_MK3EyyLCtcfWkZpU-hxYY7bmFE604RCmzgF5TK8Faw6kxkZioZ6jpyjvx5zsmJNbQUpevbAgnKxOhoneUfA9NhY1jFW3OKXmEFDC9r1ME1KF6C3GnvW9zUviSl30tCFcFLXNyuQsxxQRLAXbEFkOk-XoegnXNxMwD07k1g9ZbwRSLsFp7jQMQaOi5y6zrzwxDyNRSBBcTNvi0FOvBDdIC7n0ZlNDZMsc5ejcveVUh-HIBS48rf_9Jxgau96VaDn1vfWZ50LHp4kG2MMbY46aikjNrE7ydYBrZrtOpZKeLhjnVEq_K71pAQ6-7ypHL-J8yMeNHAmwaN_60YdMfxX-ypI6Pepbkug0Y2r9rwTlnxZCb0087uI4UQZiDiXsa2_mitkN9bAaIOnjGKHIGqzEyzPs0hXg55jK4OY0d2yuuN2JPqtjmJAVN1ec9Duh5VcgN7yviXajb8hE6uUTAXk5TD-2q9HaKsjneal-ffazws2aloBtwydsFOF5M6cEUrDiruPN0jheLW-0Uf4vWioKQlL4A5KiWEGxA2YYIxIQMG4LhOdW3gTDTXtL85nI5ww9w7pjso78SALLWDI0dJZ9e0mVXOrxvzOi5JZjjv7z7fEBFWqeqXaBKw..&bt=dbl&ch=AQEAEAABABTdTkPaYWkHwAHbFRuA_nHYW0v02Gb5rmc.&v=2&mac=AQEAEAABABQjEoxEZHmyM_wWDYA38WCL25rQaFTH8PI.
+.netflix.com	TRUE	/	FALSE	1828268932	OptanonConsent	isIABGlobal=false&datestamp=Sun+Jan+16+2022+15:21:36+GMT-0800+(Pacific+Standard+Time)&version=6.6.0&consentId=8ef2f105-d3ad-4abc-a1e2-4fc0a3508328&interactionCount=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0004:1&hosts=H12:1,H13:1,H27:1,H28:1,H30:1&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1828268932	profilesNewSession	0
+.netflix.com	TRUE	/	FALSE	1828268932	playerPerfMetrics	{"uiValue":{"throughput":23864.3,"throughputNiqr":0.6514358671437284},"mostRecentValue":{"throughput":25270.2,"throughputNiqr":0.4002064025883344}}

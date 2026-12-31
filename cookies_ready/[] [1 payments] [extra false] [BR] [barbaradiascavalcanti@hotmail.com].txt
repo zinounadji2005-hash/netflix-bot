@@ -1,0 +1,23 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: barbaradiascavalcanti@hotmail.com
+– Verified: false
+– Profile: barbara\x20dias
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (MASTERCARD 6805)
+– Cookies: Admin  @ logsETH
+
+.netflix.com	TRUE	/	FALSE	1812469872	OptanonAlertBoxClosed	2026-06-08T15:51:12.007Z
+.netflix.com	TRUE	/	TRUE	1800227891	gsid	ff070fce-5c30-403a-9639-a22b1aed7edc
+.netflix.com	TRUE	/	TRUE	1812469913	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKpA-BZ7NGh3LvKYCYkE3kCN_NBKG4xAkxT5od7L_2YVXLyKUejJG531V6jUiNFA1MQeUq3H-2fReuiIp-ViZOa7fA1qS2kTrsWqU7gE3YxK4NjXq7Gmwh7RyeHfk01mepRLPMzMM9zOPcj9_DdyEAv5rDcSSQSA6TpJ2JDQSntf6U7HVwA99JKEndVSvivbT0bu1iNCRiwSmru8ux5TuxjoW4eDl6-b_3ERJnEsfc_s2lpz2p3eufO4Q3MGF201bphrhYG9_WEjFj4HYUdmZ6A47izdCwE3lSa87jkkRPG3Vgv1IIXHK0vhmwoc-BU9J9-_lQQjJliSnPR6HqwXZMD_BZPPoGlaAkcCI9hZVvksMvrcoSt9tg5mhPz_kfKu57TYbA63V0A3IwT8QoXppNNU_DBNJri7eQ3q2E4IkvTHuNkHZn06Q0lX2y6p1PCpQEmAbsyXQeaW8lP-iwKHHO7AoV5bth_1b7kqUGO7Xi2tEWmpaZ3NJTkSLilznT9fYC95jIB5yswggA_BGdXq4GdUYciYU_J5f2Cb1GT9Kz6YocY-UYOoPU761MvGAYiDgoMBDoHTDdHNw0Va_rX%26pg%3DYQ7FU5ULK5AI5DFHJB3LYYGKGI%26ch%3DAQEAEAABABQkBblXk_JfXzHUHKziZnFcoEb74rI9y_M.
+.netflix.com	TRUE	/	TRUE	1812469913	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSvrSS9E0RGtb-H_rOshpXUFuzLsS1uvtY.%26dt%3D1780933912728
+.netflix.com	TRUE	/	TRUE	1815493913	nap	BgjduevcAxJJVsq5X173OcfHrsZ7sdy4-WmXb6VrJu6Dh92VXEIIlBqs3Bce2DCRjwOKk-YtneKBtXHXduJKQ1pBXiRNwtVreNuj13DIuPWxZBgGIg4KDEbhZTxsREQCXnlOEA..
+.netflix.com	TRUE	/	FALSE	1812469913	nfvdid	BQFmAAEBEEvhcr-d8ZvWsJwMJM6Pk-Vgit3P6oXfn0WDWmxiHGPWvohvFLZ7ndNygPSQKNhetJ-CRJAAt_Tz1jyiMhuburFmdmWkL7nXpxXcFjB6XAFcABRvb3CeModRfyGtFUtVn7H9Igo3Ki4RtM7qVn6nhlNr
+.netflix.com	TRUE	/	FALSE	1812470344	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Jun+08+2026+12%3A59%3A04+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=38bccac2-d595-414e-be26-00247b3d9f3b&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1780933872346&AwaitingReconsent=false&fclco=&intType=3&geolocation=BR%3BPE
+.netflix.com	TRUE	/	FALSE	1800227891	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800227891	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800227891	profilesNewSession	0

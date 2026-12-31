@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: pattycdiaz14@gmail.com
+– Verified: false
+– Profile: Patty
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: EC
+– Payments: 1 | CC (MASTERCARD 8695)
+– Cookies: Adm @logsETH
+
+.netflix.com	TRUE	/	FALSE	1800227895	flwssn	ac3bfce7-ee31-44ae-a74f-d45ce5482a3d
+.netflix.com	TRUE	/	TRUE	1800227895	gsid	7c6e6b9b-02b5-4802-9dab-f6df7b66a512
+.netflix.com	TRUE	/	TRUE	1807465924	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKZA9XBn58T569Wu1pXo_UW2RVYxtKLKY3nJiO9DeUvrI8B_i_zDpXbQ_wtVfNRTIfw9rkrJeyV_Hk2LHkFnrPevDVkk8R1stCNXqZudIGNatqydpXjXCLkptO2t-5ZnJm1l57qJ1JXtYCZtbl1sJwawB_1WpzI1TLzgUTGU5rZCntliSmRo5kxYJuFSCZP-Yt-jM_thSuv7UO3-W6_qvxtU_8fl9O0mXjAMuCl3GeoDuNuzd2lQlIDrkJ9JyD2nQ8fuMTH1py6xKcy_Igin85JtF8ORHQaXcYUIagUJNTUCgmm-aFgHZRsnZiGkrRy5x3mX3aL3xnMInX-yQjezkihK5vnWXROTJ2-D08mLBgUJyStqzuQri_bzqmN9-5g3me9M0y_XE2U_NAf2YQLXpOQv4y5ZFgbDfSqDwRtH72bUgzmuICtNGiyeW5cczXCoEgRGTTjur18khSxUmHjAlhlFem-bkZXW69NJwsIAWpBTkF9JOdcYC_Ac0ZViEMWZxpfrjCAsRo3bRhugtqin7xr9Qj-Od7AzzwpL14YBiIOCgxfp0rlHVB2OoTSFk0.%26pg%3DBDNQ36F76JFVBLPP6CVKUBRIJA%26ch%3DAQEAEAABABSDGvdUGds43N3Bz3bY5L8W0pkMZdoM0ls.
+.netflix.com	TRUE	/	FALSE	1800227895	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800227895	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801764282	nfvdid	BQFmAAEBEI-Ir0YzZduFtJXRmpfgEVxgBrDkEHcFReLjPdeZR3ZSAmQHeJeT3_Ewp876d86e5mgwtqqLCV_13xUZ4omf7OETVWh_jbma5RTLR-TGXReRBh4R0xE_2MEHy4PX3drgApTPNHP7KKFSxQz2wiNp-WpG
+.netflix.com	TRUE	/	FALSE	1807486384	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Apr+11+2026+18%3A33%3A04+GMT-0500+(hora+est%C3%A1ndar+de+Colombia)&version=202602.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=43767ed3-031b-4b61-8252-89994cad6834&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1770228243120&AwaitingReconsent=false&prevHadToken=0
+.netflix.com	TRUE	/	FALSE	1800227895	profilesNewSession	0
+.netflix.com	TRUE	/	TRUE	1807465924	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRkfHdbBEg1CWHasHOcwR34czfHJjSPgqM.%26dt%3D1775929923327

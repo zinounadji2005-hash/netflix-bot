@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: samantasouzasouza71@gmail.com
+– Verified: false
+– Profile: Samanta\x20Aparecida\x20de\x20souza
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (ELO 5658)
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1828179814	nfvdid	BQFmAAEBEICuqMVsBf7bpuYOPzt62lpgQ8Tfvj_tXxzE1zx4PKlZlEyE22-_Y3CV8sff5we5gq66vnmtFsAM05LDHFr_H3VwJcPOaaVwvvZd_D3Q7WY6YvZAETxF70ufKefHZyCXXXNG9d6GTXWt5mwtWUfDZtri
+.netflix.com	TRUE	/	FALSE	1828179814	OptanonAlertBoxClosed	2025-11-09T20:11:28.758Z
+.netflix.com	TRUE	/	TRUE	1828179814	NetflixId	ct=BgjHlOvcAxLMA3mpPLX3j9uQpsHwb6ctxTFMIIOGK2wKUmsSBap328HaB7lvCcwlxyjRUUVVuDfDWFqRDa5ZM0t3PQKXzxhPYpPouQjj4VKvm0HSmKilWUuLkXJSjua2yqlE7JIgwJ64zBStkWZXA_HFH94zPBFGbG1g8rlBHrutIit0GoHzNfBF4B3claUVQjSnR_orKce4hA-QFDjzPiq5z5XLl0dkazK4tKJenSQ_KuIzDAY675KHb3AnzLADyMkUGp5HHgrS6dfvmZbVrw0qJLGLu1_Teszl5EpfOpjzKTbeejgRAFpfKUlbb1VLv7RjXK1W7v3rJRKDHsnoFEYQzJkyYZXfoEomPFKvAuvob5XZVkvYjJVT6YnMtAix46EAJtUE5EuFbFSGutEzyGCPsCcQivI3wPg8x-gliiKMd-bp024LVbbmYvJlg1rsk_4kUmXpZiMpMyIK06-85U4bejZY7RzrS6W0YviZgrg9TelJweaqYBF-01HbTO4nbPQ-wHgADBbH0UQP4jde_HJTgbyxmOHuCX71EJtdoirjHa_vE3NorQD-SSY63AqfF-lZwavAfGLJUy9-lkG5o86tdNN0H1DZlAE_qouVyuUrnXJ5iRIYBiIOCgzuUVBot8r-VAWfZbU.&ch=AQEAEAABABSmQAwnYvkOCf22uZ4QOJhcZ_WX56XDhNU.&v=3&pg=F3R4WGWJQZEFVIOWG3H3KF6CJ4
+.netflix.com	TRUE	/	FALSE	1828179814	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Nov+15+2025+13:10:25+GMT-0300+(Horário+Padrão+de+Brasília)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=1f369e37-e0c3-4c5d-81cb-0f483c0b7082&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&intType=3&geolocation=BR;SP
+.netflix.com	TRUE	/	TRUE	1828179814	SecureNetflixId	v=3&mac=AQEAEQABABQujTdjZN9czrfVQ0z_N5YO4idmfue_BPk.&dt=1763223012609
+.netflix.com	TRUE	/	FALSE	1828179814	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179814	netflix-sans-normal-3-loaded	true

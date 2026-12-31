@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: keilacamerinopessoal@gmail.com
+– Verified: false
+– Profile: keilacamerinopessoal
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1800421582	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800421582	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1824181590	OptanonAlertBoxClosed	2026-10-22T05:06:30.362Z
+.netflix.com	TRUE	/	FALSE	1824181591	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Oct+22+2026+02%3A06%3A31+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=80ca0d84-752c-4bae-b0ce-8705d1c521cb&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1792645590&intType=3&crTime=1792645591352
+.netflix.com	TRUE	/	TRUE	1824181620	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKnA9nLuqPt2HHpD8kfbrmVzADTlOCaWiR7Y3Z9xNjvqp_KH3mW5hUjB2qNnkfptjDHu_QLccStPAOzYks8h4ejn44Qu_ekQZ7A2JQWRgapvzmNrkQTb559wPT3L1XjptUi9SQauAH4uo9WeJCENd703aJvP4evF40yyvmXALbF0Lawc_bRirFG7S7P6OnJxqj8oBL6aiDao44iBiRyRG_E2kKr6rvQO97XafL82GDadhEZ_gF4Ig0JeEB2OXfEJMtW9MMkvVEp3aW791KCBDPl-NvPYLe8tu1etloDeHtN8mh27H9rV7YkpRyWUtGIh78siewUcjhzMeIZ3bAJ0-lmJrj35jljAdiL6VOYoUNrBmgtjYagrdZSLnt-SWDULMzRSmxe_YVBh813dINm0oNaPTw7u2BWOBRnJnz3iFYy7r43exFY15epMsnFD7z0LjP-YjqUYUlpfEL9yTZup8Ptmdpoak8cO_qE7hZOvm21uGz8K7oML9jwvZG60NCIXfC1ZXx0mJqoOdzR8dyQTfcJh-praHXrEAggeJRgUzqdUbwLXrh245gKcBgGIg4KDBj6mZmitIq_p3Qzuw..%26pg%3DHKHYR3UOWBGRVI7A3ONFQJ4S44%26ch%3DAQEAEAABABQncR5yrd25s8yViOjAiHXgqa6_MIwlOI4.
+.netflix.com	TRUE	/	TRUE	1824181620	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQAv0Y7hGZfI2o648hyD33nP4xuWanEuNg.%26dt%3D1792645621364
+.netflix.com	TRUE	/	FALSE	1824181620	nfvdid	BQFmAAEBEPU3nKBWpB38_CySJZlR72VgGyvMdteLAF1gvzYhUkt6pMh63Ze9ice6OLAe-2Vpi9L7PqUMDD4tditLeJoAbKWfpMPK0jn9aKy_9wwxsrBCv3dGvQSpn7G4-5kxF0gim47DpzrTCj54WjmmPMCrUMuE

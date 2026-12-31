@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: loubari_37@hotmail.com
+– Verified: false
+– Profile: Mtheus
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1828179810	OptanonAlertBoxClosed	2025-10-15T23:14:09.192Z
+.netflix.com	TRUE	/	FALSE	1828179810	nfvdid	BQFmAAEBEHW9UxQFDbmrVntJOxXizTxgW9yydxmHjfcwM14L37hMm3QtgaBNUupUdTk94wBW9B1asqfR_sNiPFYndKr43aovGIn6h6iIODjN2Kp_lw_KEk9MrFXBeeA__b1YFiQiscTkrL_TrelcC6VupIIp-U_N
+.netflix.com	TRUE	/	TRUE	1798994456	NetflixId	ct=BgjHlOvcAxLeAzJznBv-eOf0aq5gwqA4jRGw1OVEPxzypd07to-IGRcsQZld7RmVLTGja7VvWjP9iNKbQBiPUS1nJo1O12BOPDPpB4ne9ENVpE5XqDdMQXzjyJQRIu-fNbfBZ4TuV5O5JZgC50uCrFRaHun06HWmi4eZ0bGEHgv9AGrwr7I9A0kX8w0_xizModGIzCQDW39ViIJ3fmd6xi9oi8E2lNW8cuPW16ElH2o8_ZRzD1bqmiC9tDGEmYJDqF0LD036N8MWrUziDSsDYGSgVg3XZ4EJDw3C6IJ2N7cOqE8p34L-Z7WLCEo_9S5ZQqk54cIFr5rjlQ1-RhSR3UhUU73Urkj_7SJ9Wv_YCHipvzDHxzQixm48dipQjGaNFu-GxhcjifEvIQOh_m5Q2s56LYs0M5PDOenq4Dsha1LRALBYJeCPPyM-XbOXP_nuKfLd4K5nCHsPGYjnnDviD5Ff9wn31_neIO6BjOEv6W8fLMRDBQ0Ssqz_d4WJSICErw88rPrXZLZKLJVmueKLHNHPtxs-z8nG6uOpdPuN1qCu3AOnXNsVrUuw-lAGGTmZBg82uRrN0yazVP7iTmAnLnRCLzcfpxmgd2U9TQzrmtAo4q_T9JLirW9UrdKUlWy06NpKOXWAJI8YBiIOCgzZaRGQJucX8GdeBdc.&ch=AQEAEAABABRFKxAQOvEBn2d-IUw4KUeHQe8u5meRAkg.&v=3&pg=IGVSJY5LD5FMVDOI6M6GJDLSU4
+.netflix.com	TRUE	/	TRUE	1798994456	SecureNetflixId	v=3&mac=AQEAEQABABT5rSknYJzmzpMccp3hFaeqRJ2gktiM9P0.&dt=1767458425738
+.netflix.com	TRUE	/	FALSE	1798995526	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Jan+03+2026+13:58:46+GMT-0300+(Horário+Padrão+de+Brasília)&version=202510.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=5f1512c4-da44-475e-9a72-91c0cdc3fb8a&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&intType=3&geolocation=BR;MG
+.netflix.com	TRUE	/	FALSE	1828179810	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179810	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179810	pas	{"supplementals":{"muted":false}}

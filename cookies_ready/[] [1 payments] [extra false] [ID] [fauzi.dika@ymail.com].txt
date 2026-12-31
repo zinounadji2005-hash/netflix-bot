@@ -1,0 +1,16 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: fauzi.dika@ymail.com
+– Verified: false
+– Profile: Fauzi\x20Dika
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (SHOPEEPAY *********1210)
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	FALSE	1806149951	SecureNetflixId	v=3&mac=AQEAEQABABSGftGfqQK5v1oTOTV2pBfRxXSwX0vueq4.&dt=1774613952792
+.netflix.com	TRUE	/	FALSE	1806149951	NetflixId	v=3&ct=BgjHlOvcAxKeA5BFr2TB4EMsHxPxBbu19RdNXmrhuP4fwSf2MYuqWW7i0MwgVXNeN0qbwlWqe9ejpg9zfVI19TBW6mhcj07yXkEapNIp-jUU5TcvnQobJmnnbVYqb5lfYwT0pksif___llR-I6JZ7d1u_sUDvfDqGI5DsBTUtstR-iIOlvUlzwlXw8_eWJWYNfJ_OGwHCUqH86yDs8ATxH_Q_rbWyngB00qahie36O2FDvxBntHEe4VDrO34NsPKgrk22ixC5_VZlVVERvpVKDCkKYA_-IDpPmTNQ9aQwv468pV4xhVLSolg5fKuvfUNJukDVHsA43UPRTA2tR-AVrO_63g8op6BYoa5Wodi5l6urq9uuois3jIravs0iiGyjwnfUXjzO2lsY_gGpGhHoXsHJt32B0Tbir_4r1f7M-r3MeBewzOMqnH5Dc97_TPVkuWl76NTGmkOsGQ0ZnKEI5My39UtJjVrqUuXvjagEOjBfIeyPyt-o2aakJtYaoGhz2pu8EA9OOJ0gHi-dtxb3wAu2DtMLYM1HI2ZPPS8GmmuQ3Q_yEapTBgGIg4KDATOefIWfspIxvOnPA..&pg=MVB6JMG4JFFLVCBCQVCZPR3DCM&ch=AQEAEAABABTT2ZzBCaVTwlkEI8Rn28M1NxjLBrpHZTY.
+.netflix.com	TRUE	/	FALSE	1806149953	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Mar+27+2026+19:19:13+GMT+0700+(Indochina+Time)&version=202602.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=749d45f0-feeb-4e7f-bf2c-ce4701978116&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&prevHadToken=0

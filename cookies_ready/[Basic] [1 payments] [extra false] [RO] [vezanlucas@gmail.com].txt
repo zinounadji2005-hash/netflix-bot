@@ -1,0 +1,24 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: vezanlucas@gmail.com
+– Verified: false
+– Profile: Vezan\x20Lucas
+– Plan: Basic
+– Next billing: 19 ianuarie 2027
+– Extra members: false
+– Country: RO
+– Payments: 1 | CC (MASTERCARD 2946)
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	TRUE	1829250839	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKaAzm87biimJC5nvxe_CCAd3I6FJ8VdiMKdC-CefGzYOGWmPPEWnnMrSL1uU4y4mNbn86rUon8wKKHOnxcr_Xc1xHhiiUQDj_tz8oGtAgl16vzrddCizqD_bfeQ8UFlcNnGYotiFFxNMFqzHktKnf_Qdns7Ko8Q8tgPx54CfgHQNTQZA77a7ADRAfkSMxexJA1t5tRtdDIz7aFk2SyAgnXmzwxK4cHhTbgLr8RsSPlS6ZGO9Ts9vvdHzjhOdWAXWWy3bAcBZdYplSnQy6NzYpOSOV48ttSYlupFxPgN7gpWisdZdX7hFu2BZtVvTEw_Q0jprFP1dOIR5LV_Gsk4on5roVxnZs9qae6eKKFHHzJzBgOZR4l7LjSyYk3YNspCjJwVVpwGAK4UdG8q06Aj2_JQRpFCJaeDwxzCzNa7pI2OBG_oeh7ZYeK1mOPf8iKDwpCcLNAQu_ZtwseQMJfdF86pkzBU8sLg-fM1bI3hfetkkHJFQN4WB2N6l7-0RdhCEiKgwhrVxTTQGF0NRuemwZVMSkhIAa6BbFUuUloGAYiDgoM14jSJyKgBPcHE969%26pg%3DZCCNZHONBBCGVGKEJGTUD4VPUY%26ch%3DAQEAEAABABQ64mAfCmOQxdmgxcKcd-kWEKsj3H9pD1c.
+.netflix.com	TRUE	/	FALSE	1829250819	OptanonAlertBoxClosed	2026-12-19T21:13:39.933Z
+.netflix.com	TRUE	/	TRUE	1829250839	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTb_ZPAcVXc-Niy_LJealdefYKEFIH8VEA.%26dt%3D1797714838446
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	e25141cd-0836-4aae-b969-1d6476efd069
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	25c3f92d-b5a7-4a60-a983-15d61b9773d4
+.netflix.com	TRUE	/	FALSE	1829250834	nfvdid	BQFmAAEBENSn7LjBJBDl0y89OG-34qdgv1pS1z8tCePo15Jxm4jb7LCZtXJUpBxRQ_6pD5-AJGT3MECtKbNW3gEdwkYsawfgUggIcg4hquSuNwM-JvSUPsBMhdv7FHZeR3wLQ9dAfjA76MCYI_0nBnq0d2RJSDFp
+.netflix.com	TRUE	/	FALSE	1829251812	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+19+2026+23%3A30%3A12+GMT%2B0200+(Eastern+European+Standard+Time)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=0bc40a2c-06d1-4192-8960-e74016ff5ecb&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A0%2CC0004%3A0&fclco=&lastConsentTs=1797714819&intType=3&crTime=1797714820364&geolocation=RO%3BAB&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1805491812	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805491812	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1805491812	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

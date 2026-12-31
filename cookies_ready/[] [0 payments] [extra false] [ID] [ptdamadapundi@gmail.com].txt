@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: ptdamadapundi@gmail.com
+– Verified: false
+– Profile: ptdamadapundi
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 0
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1816172544	nfvdid	BQFmAAEBEO7HgC3i5GmF0ElvPGWRaKlgTvehMp1kVUMSIe8lMxWYc2YZpxd1gfpJTM872DT1VXhK32A5vxGj6QC6K9QE4UNEZYTu56gr-s-choZmdYugYrjyn636ncg9-2ZXavgeQkQoESZQTTtXEeeXI9UnF8_G
+.netflix.com	TRUE	/	TRUE	1801249011	gsid	ef495fca-93ec-4dfc-b688-cf217388e8b6
+.netflix.com	TRUE	/	FALSE	1801249011	locale	id-ID
+.netflix.com	TRUE	/	TRUE	1816172601	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKGA5r5eK3Vrs6Bqr701PAgsVxFCfPYH94BrQLpwHBRMiuEJ8fZV1_dLS4ptZI-Hwcp3vXmh0DaEG65st84SJDCHO3AlHpYxunRDaeef_RWJCKsashLg6U3cNlcKOdEgkd1OcxUWfZxehgpTo24UNbTlLEb94wEm_CSMppPvGCyhN2yWQzi9jwnVYj9QKRJ2KAgFlK3kItcfte8WxEo6-xuuNtAz86i5Gz3ab9o7Yu2BzErZtZiKjTnkNw8GSh6gN1eolrgzrmiRg27orUucv6DeBHRfCh4lBPJnbsXLNjL_XFhRueDcLUDDWtQKHg9QGRNPsezpTrCm1Tfb9x_-wuUWNyhQF_MrLd80FyKfJ15o4SdY3bTpE0Ue0Ow77fQulDdp9LJGI_J8V52mOJMlFzhsAA1ZhNSyu4trSA8BW-Wxlgb-KkmHJp3hXwat0Q3p6rgQGygVhMTOQndx0Ff-O3u1M0ti8GuSfiRmNExOFCXsrsOg-g4kCuf4rBI84R--qyctofyJuJ7iRgGIg4KDPxUPD1HFBehTTT8Ug..%26pg%3DQS4LTWQKLNDK5J3AZ7I5ILZKK4%26ch%3DAQEAEAABABQ-i0vRbbVuACEGkYZhWpG_-3zJa0aBqqs.
+.netflix.com	TRUE	/	FALSE	1816172601	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Jul+21+2026+19%3A23%3A21+GMT%2B0700+(Western+Indonesia+Time)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=66b3e1de-de6e-4a9d-bd94-cfc8f0876d29&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1784636577116&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1816172601	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRFTjpt5N0vO5JtVsgiGJpSOm3zaI7qeO0.%26dt%3D1784636601050
+.netflix.com	TRUE	/	FALSE	1801249011	flwssn	fd64ef63-3a38-4d0e-ac49-61a5e169129a
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-normal-3-loaded	true

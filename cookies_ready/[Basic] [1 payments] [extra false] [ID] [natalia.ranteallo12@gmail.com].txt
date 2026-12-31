@@ -1,0 +1,19 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: natalia.ranteallo12@gmail.com
+– Verified: false
+– Profile: dhede
+– Plan: Basic
+– Next billing: 25 Desember 2026
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (SHOPEEPAY *********8565)
+– Cookies: Cloud WebSite https://russia34link.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1822567747	nfvdid	BQFmAAEBEMJ6XXP49D3K3qSnRpI-jPBgpNa3ue9s9u90eqfy_yRR09euo4_hlhPYMx2zMZVMnOllNquTdc6Kqu9wjc0XoehLLZqS9SqJ6K-A3aJipcAnrWUrO8naoMK4kitCl1GNqVc3WQtKu_uWWTHzCIT6vA39
+.netflix.com	TRUE	/	TRUE	1823037474	NetflixId	ct%3DBgjHlOvcAxLNA0m7Y-mjcJ1JSKZNjBl_-sZ1QfZWYQqW5zzVFtNmVkzhpzsKAbgCTir6LLOgUJnKLdHqedL58pZAMbOLYPIgLGdHcWRh1R6D7XX6eMKyfFy9InKjE8XJPMWwN75F0GYNqzEkApO7T4ZEnTc13lB20lxO2OqhB2uyP6xX3spv4624DwmWzw7NePPFdvvh9SKZG6nvdTzF4oRSTkW91u3Z0gLOJN0nLmkcDalcFUdbaQZlR-x7a_JSBLmwKA_Dc9HnTvFyRIAaCIKwOmDAL-OG-Eqj_aBnJQVoF4mR0wBObThswel1O4BLZBG_SUyUYlb1SwMeAi1zfu2M6Fw622GOgA64tAJfki2m-xVUzG-nqHFLX8XSZdFE0BMhSxGjOXj6d2J5lbzwnpSrT4aEf41C_rJKpwufb1_g_JhJwqXp68L0bdcqKh6JToSYTSagKDrVbK3hK-aKxQIjEnOEbkHw__L39n_eabPlnccGCmMQx9sORBRPL2XSX7p2P5sCx58od8ZHMr4Bx-lZNG8uKqzCKmmSGz1SuYzEpfmoq8n4XNPSKN6KpUe8lpBFGaELtNDU1gLteMFM2D0xY0UHq9anUPffM4PDv9mQPFmkIK9CGAYiDgoMdZDGLfm1POxSlLFP%26ch%3DAQEAEAABABRhYKEoNax_AxTKEdchX3E4V3lu_NulfXw.%26v%3D3%26pg%3D7MU5TQBK7JD7PFK6UC5DUAVLSQ
+.netflix.com	TRUE	/	TRUE	1823037474	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQH-CwYE1Wtzfrv54Wwy9GHZ3dM92MdOrs.%26dt%3D1791501473493
+.netflix.com	TRUE	/	FALSE	1823037671	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Oct+09+2026+07%3A21%3A11+GMT%2B0800+(Central+Indonesia+Time)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=9d3f80d1-0920-4554-b0e9-1358d28f10ba&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1791030407912&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1799277671	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1799277671	netflix-sans-normal-3-loaded	true

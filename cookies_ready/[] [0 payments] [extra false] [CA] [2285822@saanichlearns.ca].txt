@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: 2285822@saanichlearns.ca
+– Verified: false
+– Profile: 2285822
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: CA
+– Payments: 0
+– Cookies: Cloud WebSite russia34.eth.limo
+
+.netflix.com	TRUE	/	FALSE	1822098660	OptanonAlertBoxClosed	2026-09-28T02:31:00.060Z
+.netflix.com	TRUE	/	FALSE	1822098660	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Sep+27+2026+19%3A31%3A00+GMT-0700+(Pacific+Daylight+Time)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=25e7feb3-ec9e-4801-ac1c-9d01844260dd&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1790562660&intType=3&crTime=1790562656225
+.netflix.com	TRUE	/	FALSE	1801249011	flwssn	b8aa87d5-497f-4215-804d-17407d0070f2
+.netflix.com	TRUE	/	TRUE	1801249011	gsid	22560e74-62d3-476a-bf66-b51c0746f919
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	TRUE	1822098690	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKaA3iESZepWt_WwAqGaY3nks_kgLgYI7SrvSTd4VMLrmzQe0cwls8jRmsijpK8zpGKhmB9b5myOks-XM8I8iPzAPYRB8_LKNjDJTvgxBHHzs1eVeoOP_m4UgEPzs6ub27q_xWCNBccAln6GZRGQzMwqE212hvHhwTBEgEWDwCZ7rLJsyjuCoKKuwblF4aHSv1ZziaqAlNAVINrsQnG352_wAS2AV_AvJijapAn4ET8fzoxrUnuKJr5Zndgj9yOM0PP8Mov7DC3OyC3n4-WcOa6rebCFwvSE_vrkQm4ZqFZ4zroffPbxOIWu5jw6RfqYJf7famIR5J40z0GjYGUPh0JbF1x-kiQuBJ8NHu_R6HSw10Z-JW2RZWC6KJpxffBPvuGAvSo4LrFYJ8976Hff_O8cuZIkP5v1dbljXyfc3uyytdUpkg7G_zW99YWckMmAC9MWBjtaiWro0zki2zR8CBtIZTKMomvF7wkAC1g_OfUxINUTgT0Bw7Os8agjBmBxNaGs-IemSf5TbnsQKN8snPX82a7recN69LoFG0CGAYiDgoM58bXOCe9-quXEfaw%26pg%3DDBQBUJXZCBDBJMH6LDCWQTYWHQ%26ch%3DAQEAEAABABSIcTfxEU2XU4IwI5k4A1dzcEKu3PEk4Mk.
+.netflix.com	TRUE	/	TRUE	1822098690	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTYxvd2BsVVSysVllNRWfsemIaBx5SVTzk.%26dt%3D1790562711664
+.netflix.com	TRUE	/	FALSE	1822098690	nfvdid	BQFmAAEBEBTasLUGWSFtvZOCKQXmcMVge6UJMHtMD31PJmVvluKweDconSNgKl-N-LOX3kNXWQ7WzYcU2fxdMRA0-fjVEhqr1nSBXvwF_sAV0ODVThyJLqjqGVepSVbtE-WQrD0Wzu2O20k0uqqfWijKmuej_p-Y

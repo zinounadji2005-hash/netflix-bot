@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: amandareisfg@gmail.com
+– Verified: false
+– Profile: amandareisfg
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1800227879	flwssn	eb44f170-f5a9-4056-b3cb-3207120c5fea
+.netflix.com	TRUE	/	TRUE	1800227879	gsid	ee567174-15fd-4207-bd64-79cf3a408dfa
+.netflix.com	TRUE	/	TRUE	1823707958	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKqA5FGuSrzzKR41r-6VyHl2M1qB4Va7qxGD_4iLwip1Rpecz-ZH1sLNIZfN2jGg5QCjorrzl5PlMj8VWvQUWtkDMg1yPOkfRV8QZv9JTHhDGB_cuulTQ1OWoeveFqeMHZqQMV1h13fxb0cITMoc9i7iC5gjRIy4f4y1EixxLX5PRTzNzF19prtEcyvTDw09EP4x_sGY8WFbEdmKxpXLITIh0qDVOyqVDvjbqFOGBGytN5EcQxGOea5K0-qtnUofFcvsD3ybaUuCwdG25nP0iIYAnK65PDbm4TgnpkvMg-2zanA1UBnlFF_1VCi1wUF1ky4Rm1EU5tBVw6_KrjsnqUHoFT4Op1MrsDzqbsXG9egTOGM5IieUwJHrOUdCJN3U9p3mr8fl77owjOxYVtJvKF3tbSU5jli6L_02RzY1eQU2Ulx09qH32GnKYaoBbLL4nSRk3uBN_DtgBpVNztCq_HO5EdZDCrZ4xcc5V6K00PvRyZQSNkz_mDA-hCLOzz14VnpsboxU8Kd3SIYyWhojFW61ckpgoi1LH088eFBkCVuDqy0aC_SOvDvTIZZgxgGIg4KDLBx7KdZPTY3aocrzQ..%26pg%3DCSAKZZ37B5EADOATBG5L3PKAHM%26ch%3DAQEAEAABABTdMKFSVlQbW6v9B36Jc3XrRr8TIgc5kWo.
+.netflix.com	TRUE	/	FALSE	1799947960	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1799947960	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1823707958	nfvdid	BQFmAAEBEOFm0SEHFyH21J7M5GOyvEJgtvhcVjmLP6WfGuOJfv8DzTHMGqnUC66XHLHtE3vUGLXt6nW2wrQ7ZmpsxajDYvrv4Jy_7fh_LLiPycEXHWrvvW8b9Kyq8i9kkYiOmg3VUsdcHeDMGJa4-yiLW5nYloFU
+.netflix.com	TRUE	/	FALSE	1823707962	OptanonAlertBoxClosed	2026-10-16T17:32:42.273Z
+.netflix.com	TRUE	/	FALSE	1823707962	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Oct+16+2026+14%3A32%3A42+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=dc623f07-fb37-4a02-981d-ca680691b4d1&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&fclco=&lastConsentTs=1792171962&intType=3&crTime=1792171962723
+.netflix.com	TRUE	/	TRUE	1823707958	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABTwpNfmHaj4dXiUNh36DsreVIKbjgv0wYA.%26dt%3D1792171956892

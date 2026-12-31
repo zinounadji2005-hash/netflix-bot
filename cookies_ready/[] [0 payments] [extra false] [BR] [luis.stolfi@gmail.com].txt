@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: luis.stolfi@gmail.com
+– Verified: false
+– Profile: Lugab
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: Admin @logsETH
+
+.netflix.com	TRUE	/	FALSE	1826277732	OptanonAlertBoxClosed	2026-11-15T11:22:12.870Z
+.netflix.com	TRUE	/	FALSE	1826277756	nfvdid	BQFmAAEBEHuY_ZLtBXwJK15LY_mmsrlg_iBbp68BPEolxj5r0nz4sDMec1RPEqoe_8SnUk0A0KY69FSTReRSFuif9BrgNba6x6s2KgQG_gsNi5xReuuN-wc2D1TNjKYpxtJfaGnTsmwHfgTcQ6_OmN2uT6LWNmFk
+.netflix.com	TRUE	/	TRUE	1826493617	NetflixId	ct%3DBgjHlOvcAxK4A0Gxnqa-Mrv4LP_yxeW7gibuT0020GkCiiuD3ZmFkVD075UYIRKgDgBdce10i1ifxJLwVSPgkejDL7z_t59nw4Mwna8I9SxHwXEXJcs_woF2dzdolzLTRW8MaCghsP8xYVCWIqxIHAPYwujKH0wd7VFvwihVAtt3PqCBtHv5-kEeJhsZ-DKB0k2QiKJBFbM_4APUek0AaQtv8CAmgGruJZtFIwh9z37sRB8UvBNfjXyqa-8v0OmR4p-oaK2j6q6-jbhtl5_d6uX7xMRs-YgZi1qjH4JiIIvdSz49OEMnT7UcKzGh0h7le41KmKWoZs0QgO5uyLlQZK38tEeAYlWbpLi5_zWV4xXdRaJEi7MRkrP2mj13Tzty8kaKRM4hY3W9SwuilfXyU0lo2yfqKK4-Zk0j4ECYUE9h-x8Roej99Cnsb_dedpeo5UrT9_kU24eTNeYc4adF_AL52BrHbUJ_-HlBvHSRsnIquCd35zLBVbLAmiJnWU0w0mZgjdU69vLDiPKUQB227uZsTIMzb9Hex-x46lOzmmWMXjYPL3DPXlzzxKUOjljKYWw-y3YMynG095ylST3DGLC3GAYiDgoM7XfFenRy2HAmSiTx%26ch%3DAQEAEAABABRXt1ilxVLpnjKty8DOJxB_lZjXylg-qqo.%26v%3D3%26pg%3DGBMXOFHBU5F5ND2LIKHX33NE4M
+.netflix.com	TRUE	/	FALSE	1826493616	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Nov+17+2026+20%3A20%3A16+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=7d4f9fcb-ecd8-4fbb-950c-eccad20315ba&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1794741732&intType=3&crTime=1794741733644&geolocation=BR%3BSC&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1826493617	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQBnc4A5y-15DWAmSmuRgIETFbRbSttko8.%26dt%3D1794957617654
+.netflix.com	TRUE	/	TRUE	1829517616	dsca	true
+.netflix.com	TRUE	/	TRUE	1829517614	nap	BgjMwevcAxJJ-Fb1qJDQ0gDofrPJuDOowA_vEjyIUidss1rHG3rTHHhZFSELo_DQWOelDYhGCSXulmyGfDcueRxsftaL-O3VkmAzhyeC9Jmt0BgGIg4KDKxBnmQ08I8lni15tw..
+.netflix.com	TRUE	/	FALSE	1802733614	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802733614	netflix-sans-normal-3-loaded	true

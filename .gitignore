@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tmp
+app.py.bak
+input.txt
+nf-token-generator.py
+.env

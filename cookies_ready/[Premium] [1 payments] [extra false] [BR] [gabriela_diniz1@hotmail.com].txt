@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: gabriela_diniz1@hotmail.com
+– Verified: false
+– Profile: Enzo
+– Plan: Premium
+– Next billing: 17 de janeiro de 2027
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (MASTERCARD 6770)
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1800211160	gsid	"c7c09fc5-0b60-430f-a302-50cdb5c0bf37"
+.netflix.com	TRUE	/	FALSE	1800211160	OptanonAlertBoxClosed	"2026-12-13T01:47:28.778Z"
+.netflix.com	TRUE	/	FALSE	1800211160	nfvdid	"BQFmAAEBELMqoy5IyHy2HoSjXL25v_tg23e1SLZ-PpfDM_O9sERZ7PGxnhRW8_HzMaHHs1JK_fZI-O7n2sJBBPtR3GT04CLuiDWIeRRE415xRsPdE9K2wjiF5lKh5xndwuxEwt6HB2lSWt0hhwmZMphREZYngShB"
+.netflix.com	TRUE	/	FALSE	1800211160	NetflixId	"v%3D3%26ct%3DBgjHlOvcAxKWA0xpWW0z0Y9kGqlI3yYDekG_7g0kOwU6pAnfKkYjbdPiStArSlMZMt2peldbxasJLcH6AMGklq8sVrfQNr1hAthOSnbsgzlLztVOFYFnVsNfJgH3Q8jgX2wKJE0SuviJEH1zJY2SUo--vWrxBn5PQ9yjNz6cFkiAKLhhXSI2SXNv3xQ3AQM_1vQAAuSZRqtdfYSz4UfP7XBmqSAXeQUM21V8KjJthOywvKyk_wX4MLA8zQ5nMLWJ-IOQK7coBQNviqhc7DKezU-9ro3MJ-Ya7L0o7kx2jMd5nCIpQ32jlec2JBJ-MjZZrnmKdTtyAxqFErb_3P4JP3grrhdDeWatTblCYqdJpqmuHzXnnzb-TxRnx9dl1pZfncJwM7ghomtJseZSByJRF-JZG4RFHM9ri87TDrvJfQU9AkmhDTfKzTtc4OQVQ7Y3DHQrBI8qaTajtcsH0VDX0c4u89H2db4PIQ7YEaEg91OJerAghEXr5VQ8dDCJkLqdDEvP3u78sl4zEoSBrqg3EtBymwcZes7OrgoE3nA9CfMYBiIOCgyAsssS0vfNCUHZBOY.%26pg%3DHD5Q67E2BFAXHE3G4KABDDHHNU%26ch%3DAQEAEAABABTQKo4-Zs4ol6rIYeoGn8ZhRh7r4mFTbww."
+.netflix.com	TRUE	/	FALSE	1800211160	OptanonConsent	"isGpcEnabled=0&datestamp=Sat+Dec+12+2026+22%3A51%3A43+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=ae600804-76e3-49c6-9e82-b03230609f17&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1797126449199&AwaitingReconsent=false&fclco=&lastConsentTs=1797126448&intType=3&geolocation=BR%3BGO"
+.netflix.com	TRUE	/	FALSE	1800211160	SecureNetflixId	"v%3D3%26mac%3DAQEAEQABABQQNlGYCeRpAdv8-_c5b1oaiAJ-7e3Cllc.%26dt%3D1797126700354"
+.netflix.com	TRUE	/	FALSE	1800211160	netflix-sans-bold-3-loaded	"true"
+.netflix.com	TRUE	/	FALSE	1800211160	netflix-sans-normal-3-loaded	"true"

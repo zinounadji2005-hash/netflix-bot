@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: nurhidayateka27@gmail.com
+– Verified: false
+– Profile: nurhidayateka27
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 0
+– Cookies: Admin @logsETH
+
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	2c3b475d-204f-408a-a9b8-ce5af3010667
+.netflix.com	TRUE	/	FALSE	1801407251	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Jan+31+2026+21%3A54%3A11+GMT%2B0700+(Indochina+Time)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e170ca5d-43d6-44c5-b1bf-cab6ae4c9851&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1769871070121&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801407250	nfvdid	BQFmAAEBEIzSyxlrpjpuLGXy2og5Rptg7tGplkY2cuVpZpd100M3i_L_4A32j3bDgI5wb4BjYJ4yePF_0KwFNpVAB17CUht1SxLdmZKJRFxdRcHwj4ujo9Ff4rmPZ9I75YQtNrZOefDODeMd-w-3blFWB-iCrN4j
+.netflix.com	TRUE	/	TRUE	1801455509	NetflixId	ct%3DBgjHlOvcAxKlA3-1OtygqZGUWWVPCKIJ3sgGuCLkNPmEAVYUU4XsORf4Kt_qYTrwo_Q54fEoAq5El98rHZui5GXvKSbaoXc41oAc9gE3YXj3wChKVYOmPkbTx0n7CsvZtF3pm6NvPbvecuYBp8Q5NUoxIBzPgMZPvmo4FORT0U9V5TI3pAxm0xyhgDjkZ-fd_NufFOpfsZrlmf-tdzeHAUp0VozDGNkCmDU1QAlWDccwQeMLvXjwoptw4ZKzsa35HUpkOLFCD9nl0Zy6TjtmBQ2UnLCO8h3z47y23sISZxAKGx9PtiQZ_OqeMiyIoSUoN4tGrazpNzL_-FvRIHlz7KhisF-pahfs-8ym_hMhOBFoJeDZApxx2Vrvfoxj1U1YmchVXfLGFDk3LOElDcmA41QSCaiy_juDqMLoi4MFhX2MIMTqYwsznjKHbzM-KAMip9YgjDp45H22Y6FFjxO4Arp9OekLGRocDtiARSV-77ZqEF2Fzq8bf91iM9rKowxcs8dIDV-irXyuM1RDOG4NcrIM3OWtsqpYeztWVkzKe8iB61IQmFoAIjGAvzNLdu4YBiIOCgxKJiGcDmilMvpfyRs.%26ch%3DAQEAEAABABTh3rR4Ky-CebM6X1WUYdww95ta8sn4snA.%26v%3D3%26pg%3DK4XDQ7ZP65ARPE52FCZS6766PY
+.netflix.com	TRUE	/	TRUE	1801455509	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRqeKfaCIOGrPsPLzno-wi6W6ENg7lJAcY.%26dt%3D1769919507053
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

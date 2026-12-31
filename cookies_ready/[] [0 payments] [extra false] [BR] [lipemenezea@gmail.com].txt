@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: lipemenezea@gmail.com
+– Verified: false
+– Profile: Felipe
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1812093523	OptanonAlertBoxClosed	2026-06-04T07:18:43.609Z
+.netflix.com	TRUE	/	TRUE	1818789051	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKhA-FYswJQApPab7FmXKl6KEgs-WI0QdRdkgNFx6dzkC9Kn4SjecGaVAaDV8j5WIrWaoezIpJ_JrdCHjMkD3k6rp16gy3y21Nxds9LVNSqiFetJA3LN7TJBB93lwsmkQZTfVDnlU-Aao8sEOJlkIz4TEZ2TEJfFbD_uf4bi6O4CxUY9oUEA3rEFHJ7_j8LUdC_cCAKZpd7BaoP6J77-xUUNjJFFC9aOW51XXDjcsYcW-o34AQZRONoBBqC5qA0x-lXbafY8fAD75N_JrBAJhdufPwzfrDwqabqJe1Noep6GIcotbYKUzs1Rk3OB_3v1V3KhAx8eXPBs0M56qULY8rfMpI0jaZ3QrikWOeexDKE41MGiftliF30An_n6p8TGV9B6oZ1aTau2xxtcllcBJSLK3kzzEDFIOzyI2X41UaSCMsu7XHTF3hR9FTWjyFDceZz99xEj3JCJ08AhC_PpNXzErL1iHADRUAKOzWMl4J6u26mdYefLTzyaqzU-37D7EAxz8i6ZmrfDiROZVXtOVqn1U_u55bPH04MmqvupMoNFb5UGRgGIg4KDBmBbfRM7FUP-TC46w..%26pg%3DO5LN5NJR7BE7VEXTH4PNRS37IU%26ch%3DAQEAEAABABReScuiHQMo9gLoeHWgwVEu_q0Xy4UE3rs.
+.netflix.com	TRUE	/	TRUE	1818789051	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABR8dvvPovdlKxORvECg-MOZ46YH2g8VFHo.%26dt%3D1787253049304
+.netflix.com	TRUE	/	TRUE	1821813051	nap	BgjvvevcAxJJGv3kKQJAwT_V-AvzdTbKO7FM0d3BEQpF0jv1xzJrc5_hzw8Eigub8gIBT91C4g69XLEiCoVfRN9J7fSd6gtc6NJGEslW7c6uxRgGIg4KDFlCtjSLgXKqb4N3gw..
+.netflix.com	TRUE	/	FALSE	1818789051	nfvdid	BQFmAAEBEHbjVB4nRGXw0pj0i5P4K9tgaLcvfeqW34q-B2AttlRAJ541rwEvIeqDnTOM4LZlLsemzkjQM8-Q1RpaoGqLnj0VMhtnaluouKTYsRiyxmEJSyhgYKQDmVi3ZKjLkZCA575SOMzfY_ZxGECCRoErSTXo
+.netflix.com	TRUE	/	FALSE	1818789140	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Aug+20+2026+16%3A12%3A20+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=bff469b7-c3b0-4e14-abf9-ee2721f48aa8&interactionCount=2&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&intType=6&crTime=1780557524322&geolocation=BR%3BRJ&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true

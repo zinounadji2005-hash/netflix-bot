@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: mersonzb@gmail.com
+– Verified: false
+– Profile: shadowisthebest
+– Plan: Standard
+– Next billing: 2 de janeiro de 2027
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (MASTERCARD 3206)
+– Cookies: t.me/+zkDK0tZLQsBjZjEx
+
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonAlertBoxClosed	"2026-11-19T22:43:59.676Z"
+.netflix.com	TRUE	/	FALSE	1801248999	nfvdid	"BQFmAAEBENEmpL_U947hGrPulESzEW5gy6HJMYFD_vPzOWCmj_6UTKQKd3CQXSfejLJ6Ma0EDItraJbuY3JchQjOfAKvdJGRpR8xk-TpZnAQd6KitE1T3S-SklHJ7-mw03X_cZp9jM-VFu7r6i7zIcpzNFY_9smn"
+.netflix.com	TRUE	/	FALSE	1801248999	NetflixId	"v%3D3%26ct%3DBgjHlOvcAxKjA_YNTHwSEcclpPrrKbawLEGyatujutpODNwsyfxp1OPu1nekhr57kMAnP2ZvRsmtTjuGBM3QfGAl3YMrRbvKh0yhZAIRKIR20l6nrzdY7btynNKg-YLjGNrYLCahPvMvKpjbbrTQhABc1Qmx1e0XFNuzVdp2hg-XQcqF8W0KaIX6VrW01ylsNoOTXYT-kBnvYKyXUlJ-HexEjwZl_MaXrYmyo6Iy84JxX2VhQQMoIJDrwO8t69xrdQWYARP7YdEfjOlziRWqhuNjZWQM90xWKAMvs6PbUkbyf149TXhbUKXdnl5JjHUkf3PPfWFIWfSutR5Btp6QjV_hDnkrMWfZlJ3JNfyiWXc7Bw51fmkNIGWyvMJXiJMdxE4TQjPb9z9WpDSKHxwUjR4TwhUtuHEPPsG0HV-ImfZzpdYPcBJ5DZMBw_7QhbxchoJy0690pvro7HoPE2iNRnOouK4dljpA2UHRBQtpgoTdQpLK0gxqtNJzqcWXCiMcI-tcFiNMijEo-8-BFXuoCKqfiqxLi-RTb-UXTG200_HNwlOGwouB4JQdWgDjGAYiDgoMAuDihbAT0xoycSlg%26pg%3DVQ35RSXZZBD7ZAQRMRPUK3LENY%26ch%3DAQEAEAABABRlzoE_VKA501onPaqAHwqNDndJI58A3b8."
+.netflix.com	TRUE	/	FALSE	1801248999	OptanonConsent	"isGpcEnabled=0&datestamp=Thu+Nov+19+2026+19%3A44%3A18+GMT-0300+(Hor%C3%A1rio+Padr%C3%A3o+de+Bras%C3%ADlia)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=16f16cc2-c551-4740-914a-57a3d20be1c6&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1795128239&intType=3&crTime=1795128240130&geolocation=BR%3BDF&AwaitingReconsent=false"
+.netflix.com	TRUE	/	FALSE	1801248999	SecureNetflixId	"v%3D3%26mac%3DAQEAEQABABQJOh7MlSc96zIGgbZ7FL_ZEHIouozWMTo.%26dt%3D1795128255970"
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	"true"
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	"true"

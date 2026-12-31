@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: cristinacerazevedo@gmail.com
+– Verified: false
+– Profile: Viriato\x20Azevedo
+– Plan: Standard
+– Next billing: 6 de enero de 2027
+– Extra members: false
+– Country: BR
+– Payments: 1 | DC (MASTERCARD 3666)
+– Cookies: Admin @logsETH
+
+.netflix.com	TRUE	/	FALSE	1820668182	nfvdid	BQFmAAEBEPr1AsAPTGZYmzsFoAVeB0Rg_SuSc5CCmxP6GlUxQpmvoLRvqwutDR0aSIWdd3lX6EWxNe4UVvyhBXdg3CddWsOs8BrDtgE8sKFftOCSWmSaJ7nJmV011JtfyPrf_4bcvL-QjvIap2JnSgIj9HugTDS0
+.netflix.com	TRUE	/	FALSE	1801175563	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801175563	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801175563	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1824935571	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Oct+30+2026+23%3A32%3A51+GMT%2B0100+(Hora+da+%C3%81frica+Ocidental)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=3a6ca729-4005-4537-ad06-c3f4e442eee6&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&prevHadToken=0&isDntEnabled=0
+.netflix.com	TRUE	/	TRUE	1824986935	NetflixId	ct%3DBgjHlOvcAxKLBEonGhmt5_K3QfC5ObsCk6edhm4mXb9Ela9nN_848y7bEuMMB-lGPSu7wT-a2vCdPtvlZxjPmJmCm-0Wi7Qbhw15qV2ijSIrtkRUaDZcLWjzRyw6EeKUcj_-BXbW-o5-oeTM9BxPWOBaGr6sNW6zIFa01AOoNk7G3J0QV-ElYCSYkyb72LO0foh9DeoRAhAQvpDL1s86-Vjv3eQ3oMJHh3hva24g2Vu-AevJcA2iTePejhc6vLX24AuAm_uiYfnRb5IQ-K1QL-fo-BuzEB_ErrCKh4bo5xaKLSgam9E3CRZawK_4X5X4a1oAqpPX3_un6C2breIKhKmgug51yQuAbu-PlRX67IIh2PNpMUCMnUaqnABQ3bgEF-rW2SZBT3oRZ41zWlv9iY0bFpqOlRXFtyfKmXi2Y8Ip-KmZZbzDuzQX9d8mFrAK0tZpPkNWABGc7ODw-OCLMAizjT5p43yiZBonZS54aBXyb51leN2uOlcppiowxfKQB9LJ3WPrFkognNN9R0CCwRxkaiFwckzi6s3BnZP1BS2cBznIdZYdWQjhwfpiRSi6n2rIXEbt1MPuCTXFPllSxBXZSaeS145D8lq374uy0lfzfidSwkDZuCIVf88L0FYqlSoKFkmQ-gOLDLx84Ka3Ok-ioJH8UPnHjBJSN-jDawHuCp2TNLy09tjc5NhtI0PwZqL41HAYBiIOCgxdKZ2EEVs1G2jayR0.%26ch%3DAQEAEAABABT_3Yi-ESTaPze-ZTVEAK3XF5x0JC-NzgA.%26v%3D3%26pg%3D7MARLV3DDJATPDQGKTJSAPWZHI
+.netflix.com	TRUE	/	TRUE	1824986935	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABT9-xqF9jTsyLODnEtcHkJg-AOesetuFms.%26dt%3D1793450934368

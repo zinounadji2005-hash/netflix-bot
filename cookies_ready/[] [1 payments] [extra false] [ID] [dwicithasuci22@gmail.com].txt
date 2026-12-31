@@ -1,0 +1,23 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: dwicithasuci22@gmail.com
+– Verified: false
+– Profile: dwicithasuci22
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (DANA 62-812****6901)
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	FALSE	1814280749	nfvdid	BQFmAAEBEArxowsWbeqwmlGYdsdV9ItgCEdh2JSEMzOW7adQrFoum1MM_D83r9bVMnOmHlcpNAvBCoLVxBaNwVGQU2DfZNZOe8-5hDIGC1roaPE30ZCiO4NIxJvwja5EfcNVBJBnmb6v5m71duoOwkUrEInCnTlB
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	c04dbd8e-bb60-4f44-946d-8215d7c361d9
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	71468681-f36f-408f-bfe3-0d6122033095
+.netflix.com	TRUE	/	TRUE	1820069516	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKiA9DpbUbIKtUmDbHfeUv3zUqzv4Pbgo6WrqfKO38lEaktdbqDLxak50z5wWGH3Ry1zZtZhXdRShbK_iZl7wfIv24zZvH0tmsQLaup0c5LrgigoAm5n0o1hhyg10f7AWgck1Gp3IXjzQe9oWjLdwEISO21BImCoF8nTIHDw39jwFse9lX2QRCZpFfJXulAXsZEA4qc2xBl6haVx21BLg6FLf_f6eJGuo5yeYlcOB-mmOAHw7xPF8yd5KIHivSpM0FvIwxNjZKAxeq6I-v-lFlQh607h_6gpfSIM4hVvJQvU8nxFoZ4RaYMrywhtv2BR9XW9xyODYbYLzjMO3YmsDHd-0XnI2TuGblLJFiIS2Ckrlwfj-tIyHIPgVmZPSMeGEMZkXglF9ft61OEfS99CNrld-ZUF92tTrcbv9TCR53uvxX114xOL53Mx1mF3lsXv8lkB2oQM62t6tgDSYTqJrIDAG67KOLstcykqW1UGY_5hqUuDXYbYyoR8kMbn2RKd0nLNY1SDCf9CYafvexI0awhwbULtri6ecGZFaqavqwLph0iXtoYBiIOCgy9u_YgbAIY59s2sxQ.%26pg%3DSF4NFCEB4RATTGBHVCSDR2CZTM%26ch%3DAQEAEAABABTRYMsqvCBUohPaQKB0WG-goJkE1K1zYhA.
+.netflix.com	TRUE	/	FALSE	1820069518	OptanonConsent	isGpcEnabled=0&datestamp=Fri+Sep+04+2026+21%3A51%3A58+GMT%2B0700+(Western+Indonesia+Time)&version=202607.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=f87fe158-767f-4094-885b-ac5c6751defe&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&crTime=1782744127411&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1820069516	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRhdwAjiCWKFEC55YN78JyEuYVVgnelDOY.%26dt%3D1788533516172
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D
+.netflix.com	TRUE	/	FALSE	1801248999	profilesNewSession	0

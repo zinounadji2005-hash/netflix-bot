@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: cahayabulogasari@gmail.com
+– Verified: false
+– Profile: cayaa
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (SHOPEEPAY *********5510)
+– Cookies: Cloud WebSite https://russia34link.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	TRUE	1801249011	gsid	f22a493a-29db-4664-9b17-c38c3e4cef15
+.netflix.com	TRUE	/	TRUE	1801249011	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKFA8tJNAP74sAb9npKqv-bZaxJ7u-RLIBr1wd1XiHLpWwQC1Y0zok9Fzpq8l3ppfGJWCmg-urM-MOG4rHaCbcsr72kqnuGcrkkxe9oQOyctKgOCISo-v3kggQbiLTzDFzegkxFWlevkfC4f7vSfjf6V_AxsxbJwqsSfrGB8F1SVX8CMp97iDwbZYdNdUe0Z3dKclfx8-4rXHBx7fkcZkzO7JDvdkEBQpWCdpEYy14GOJyiXga2Q7sb41uvtWiwQ8-PqvQvUdFCdz9gY1_NdJhwxQqqwQLqrcb8JEuYGzTN3nXAYj012ZX-1r5kyr19Mo83DeusZ49poL9UQ3IaurpFM5q_Yafhv-LiVMaYLYTuS7HfX9W55-KAVFdS7vOVtALU07Ls4pXc95FmI74DWDMXV6DcihLEBglRgz2SsjgVT5DEGm7JUYmX3e-pxjiiG-bhH1V9B6IufxypsZwaLyRJ_tZiwsQqEIjABW8FldoDVb27egbeJn7-tpQKiZEbshf4k3HmutIwGAYiDgoMAEwoG3y-06KkXalr%26pg%3DVWFMBTB7OBA6RDCZOTAO2GID4A%26ch%3DAQEAEAABABSg09FmhAt6EG7vxoY5VxnIOMnIh6IBeAU.
+.netflix.com	TRUE	/	FALSE	1801249011	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Dec+10+2025+15%3A20%3A11+GMT-0800+(Waktu+Standar+Pasifik)&version=202510.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=03f55ffa-eca3-4a63-bff1-9558077514f8&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1801249011	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQP2XmObMTuDbAPOjxehttHuVqG5cvDhyU.%26dt%3D1765437602263
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801249011	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801249011	nfvdid	BQFmAAEBEJbsBrWKjmi5J2WvDGxc4hFgMgrCQwSjvJQjzGJCcxRMqFvEuRTqa8hce7Xjv6APjtTuu2HBXtN7kbHpz3_DFyF-mdGQse2R94tY1uu19dRiXRaoQvlUgPODJM1xd_hoqfXS_jhGOBb8-Ryf6YK8SKXU
+.netflix.com	TRUE	/	FALSE	1801249011	profilesNewSession	0

@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: sofyametzger@gmail.com
+– Verified: false
+– Profile: Ken
+– Plan: Standard with ads
+– Next billing: January 29, 2027
+– Extra members: false
+– Country: CA
+– Payments: 1 | CC (VISA 2507)
+– Cookies: t.me/+zkDK0tZLQsBjZjEx
+
+.netflix.com	TRUE	/	FALSE	1800211162	OptanonAlertBoxClosed	"2025-09-21T22:04:15.061Z"
+.netflix.com	TRUE	/	FALSE	1800211162	nfvdid	"BQFmAAEBEAW4Y19IeIjhJ_RnscCYXUxgAHWUaKMny-pGW5-zhQWlhRzE4KyPofvtJa6borIhu47Vjx2UL591QaF-Zc-bd6gE2ubkyX8rXsBYkqozoxVsMYBKGUS4brj1q8TWyqoIlHRsBONsiRu5NMexYY5do3Ob"
+.netflix.com	TRUE	/	FALSE	1800211162	OptanonConsent	"isGpcEnabled=0&datestamp=Sun+Oct+19+2025+20%3A08%3A20+GMT-0400+(Eastern+Daylight+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=7ba1d8ae-e22b-4e0e-911c-9b7617362610&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&geolocation=CA%3BON&AwaitingReconsent=false"
+.netflix.com	TRUE	/	FALSE	1800211162	netflix-sans-bold-3-loaded	"true"
+.netflix.com	TRUE	/	FALSE	1800211162	netflix-sans-normal-3-loaded	"true"
+.netflix.com	TRUE	/	FALSE	1800211162	NetflixId	"ct%3DBgjHlOvcAxLrA8jZsAU76UODt7T2opjKML-jJR6d5ECiTLa2ZvpDqPD1SZCYYh_TErFyehfJ03uEjM06JJokbj6gptb87WpDPW9dz5g45QZiQje32RYIS-MpmHhlMZ9GgsEPFxLYuly413iFMAx3BugOOMK3V1EDezXdbiB9omntYzW9AL6KG6RaGX3wvlYCQEAtvGr17Vm9cDtmtpe189tE_ZL-hAckdwsOCkzcrI2j2GGzg1iXimcEo_xlvAf81n0SvyxPHf4Kb8fbVk3XcJDUEZD4qODBi4eOVrs04ZZxbLmJIjD2aFlKzqpnztxo9TtJAO0WU-AdKJ7p-d7tXA1zx7Z96DNjz9Lzy7HZyU8P70uu47w1u-U22-KfXKKdYRmp54RghlBR7Xh7ZMPsoeYlXb08GjXaDkuVtijmez7lGlo9vsgyDi4gOhLdYBCZe_LEFUA9Kex27OusVOfDwZi7oQrv8WXz8bbUKHEIqqoOvCFpIpPpr65IhEglADRG0ZohU5lUTiPz8CJ5qpE0xuKy_e2CYcPaA8jyT7Z0YDw_RZfm39Y6i0lrWiWSk1icUht9eo2bEOCijJzgouAdW1EjHhjQ0jS5JyjtfN5xqXk0oxk7Mdh3vvzh0s-cTeCI6hQTnPlwTOOGebwNEFQ4kXsZxTLOGAYiDgoMUI9u0dU0qYwXOHzr%26ch%3DAQEAEAABABSD63TFfbe8zzCtPwa1NWLVpeUajlIZ4Fg.%26v%3D3%26pg%3DX3OZWZDXL5AOBJBCZORO7VPHY4"
+.netflix.com	TRUE	/	FALSE	1800211162	SecureNetflixId	"v%3D3%26mac%3DAQEAEQABABT1dAoJHPddY6Ek-D6DQie4cs16UegRW9g.%26dt%3D1766261365316"

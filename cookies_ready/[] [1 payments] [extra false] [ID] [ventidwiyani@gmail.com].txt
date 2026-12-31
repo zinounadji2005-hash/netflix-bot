@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: ventidwiyani@gmail.com
+– Verified: false
+– Profile: ventidwiyani
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (SHOPEEPAY *********0204)
+– Cookies: t.me/+zkDK0tZLQsBjZjEx
+
+.netflix.com	TRUE	/	FALSE	1828198308	locale	id-ID
+.netflix.com	TRUE	/	FALSE	1818121091	nfvdid	BQFmAAEBEE7hJqK_hasfL0DgEWRIslhguETSozD8E98gTv2Cco2ByETZjFY-_j0eSjMqfXGxJeALMW5uDKFzwr5CL43fn9ayivk1aSAfTvZ4Oi09pFO7_EjlHKBDgszJ68YO7huZgaANCrab7bezSrbUkmamOaAD
+.netflix.com	TRUE	/	TRUE	1828198308	gsid	2c632bda-2101-4a54-8329-e998b278c810
+.netflix.com	TRUE	/	TRUE	1818121301	NetflixId	v=3&ct=BgjHlOvcAxKSA1N7gC8aSf_J_OmLAeVUMFQZzsEJHBx5kv-ZuuuPOIVcw4Ycp-LAcx2deLKgalVO0GsLEGRsexj_cz4Z-3VysQRby3mqebBLqZLGoyHGWW9KCu-8uX2gMJfCBQSM9JRs-pMt4eCDE1ZfULCzUBzmGk66cF9m63bQpcq5nUHn4bQltRcPV9p2AkDnwsXKOzNTO2aZ_wCnkLlbEliK9kkqeZqrba7Sz3gqD0wgu7pGwahOS4xOZFhwrpjszxkeaz56R9SmxiAKRWeJs45-Z620qjURQaBI91whTktxSVrBvQU1MOlmep845rUogXJQ9hTrV6xJ2UI8xR8QQRBOFi6mnz74Cpqm1kQdmdKLbWOJYddh3QZlJuam6M-IHlK0Cfpj00_Ark_s5rEsDoq4MLKVOyrxgqNGOQqLG5ncUvZpouGFpfTQM8RmokP5-NGbx59am1yFvMrbUltO_KUChVKNtLHuVs2fUR0E_GvteynZCLZF_ZtnRzVYw1AOfkMRlMpwIAi53yv0S6zgCUqdCbjLRl8lExgGIg4KDP3Zq_Le7-3hn9H_Gg..&pg=SQ3YW5LBJRCYXAU6MFDKDEE6E4&ch=AQEAEAABABTPHN9-eCRyy4t7EODCN31KFqYaOFY4G-k.
+.netflix.com	TRUE	/	TRUE	1818121301	SecureNetflixId	v=3&mac=AQEAEQABABSX1-AcKtS2fN2bd-yeVky2HEapMI3LKL0.&dt=1786585341264
+.netflix.com	TRUE	/	FALSE	1818121514	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Aug+13+2026+08:45:14+GMT+0700+(Western+Indonesia+Time)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=e7d6d46d-5051-4434-a826-bee26d0be749&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&crTime=1786418726737&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1828198308	flwssn	11dae623-5fe3-4191-b541-46ba6875d766
+.netflix.com	TRUE	/	FALSE	1828198308	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828198308	netflix-sans-normal-3-loaded	true

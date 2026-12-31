@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: jbturcotte197@gmail.com
+– Verified: false
+– Profile: VN
+– Plan: Premium
+– Next billing: January 29, 2027
+– Extra members: false
+– Country: CA
+– Payments: 1 | CC (VISA 7017)
+– Cookies: Admin  @ logsETH
+
+.netflix.com	TRUE	/	FALSE	1812585598	OptanonAlertBoxClosed	2026-06-09T23:59:58.068Z
+.netflix.com	TRUE	/	FALSE	1813612487	nfvdid	BQFmAAEBEJ82ibdizaM4nUYCm-7i_5Bgh0C5tHBlADKebHT3_VEHgUpOo0E5K_LBqkMdVgZIBUqGEyfpXWWXpSCl-7ejUyG2qpueXYyHEo-GUxwzJtdVvT2Bu_NUxTC9y8W-almBeBzbWidssOynNjU88y7jIhgP
+.netflix.com	TRUE	/	TRUE	1822165753	dsca	true
+.netflix.com	TRUE	/	TRUE	1825969953	NetflixId	v=3&ct=BgjHlOvcAxKWA2N4Hc3D7FBUBE5WvzWBWhvd3WO6rLThCdCdcgs0CU2KwEPjgy9WFHvMvas3twU1lo8FIQySIXlqSpk6H0vTwDmPk3Ot6LMKSt_6WTVqYevEVWIRMSgYMOBmh1gbBtDPw1dUiwZAwIhAlOvtped243WZT9401s6j3MgLX5KNk-kv4To2HlR8mFlSPcWegCYZsd6rbfPhjoPlLanw_pbL6daSAJYtbrFsGiwlkGKgdld1-kzDwpaAT21fkzgOLvpbgsQHD9T1i14_sHjeR-zVKfgPS-jDlUzEjav-bMiUmoWuvX-faPtnGKtV3IimYeHTb7-HOI8EhWB-wgPyKkhusP2glVlQX2QDauLvDGxScqPp_m9DhMGPN66ONiKRKgcr_-yEj4kn2fC2lTZxBUVt5cusqaMS7Ib36VVoaWkfum0zK7looto6j8sJy7UvVVdp7OpJ87hFYQuxejyjyezlGnb-hoDlIAx2wgOqNJedXonN5Lxs9M1bTYABQ83PCv7SpbPn1M_dAT5X1vPoHZeT1-zBu6ZROHIYBiIOCgw1wQxsdE_ADDtAPiw.&pg=SVYYRMVHBNA7FAZVXJSVXH7LCA&ch=AQEAEAABABQ8chfAJ6MOLqVmQL20pQMZ412XpA6Cm2I.
+.netflix.com	TRUE	/	TRUE	1825969953	SecureNetflixId	v=3&mac=AQEAEQABABRJOU3ia-DvYz3u0Das4A7ngUCN9ZPDIgE.&dt=1794433949351
+.netflix.com	TRUE	/	TRUE	1798867570	gsid	15b37cd1-7adc-4fa8-b1c6-9a1872decb68
+.netflix.com	TRUE	/	FALSE	1825970003	OptanonConsent	isGpcEnabled=0&datestamp=Wed+Nov+11+2026+16:53:23+GMT-0500+(heure+normale+de+l’Est+nord-américain)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=e3605e6e-3cb2-4d64-8eb2-5f1488666051&interactionCount=4&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&intType=3&geolocation=CA;QC&isDntEnabled=0&prevHadToken=0&fclco=&crTime=1781049598288
+.netflix.com	TRUE	/	FALSE	1802227510	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1802227510	netflix-sans-normal-3-loaded	true

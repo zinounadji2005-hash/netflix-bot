@@ -1,0 +1,18 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: guilhermeccc.pt@gmail.com
+– Verified: false
+– Profile: guilhermeccc.pt
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: PT
+– Payments: 1 | CC (MASTERCARD 6506)
+– Cookies: Adm @logsETH
+
+.netflix.com	TRUE	/	FALSE	1801952007	OptanonAlertBoxClosed	2026-02-06T22:13:27.690Z
+.netflix.com	TRUE	/	FALSE	1801952090	nfvdid	BQFmAAEBEEjKEq9Qz3O9cgdt-53NLtRgDtdBfE6hC-ABe36OwRv284RDwc-kCdDpzah0lCEwC8o0DEV5qy8M00OeKgumJis75gsWg_ymKLgZMHoU0UW2gzln8rKZUPbNAucIW02yM1GmIPNK82ZeQ8G9ye0XhRmb
+.netflix.com	TRUE	/	TRUE	1802818419	NetflixId	ct%3DBgjHlOvcAxLyA5myBoXD0GkvM7LI0vUjnE37a_tNi6EEujiqUujYpmj7aY-emXrNE6Cqj2bWjVt5Xn8iNNvExTtKEu_kHwrUKjTS0U9qzqp1QBGNWITvyb6VLnNNj9wxle6i7TT7AoMKpuNtI7biQx0G02nFcG5a0aHESC_5huAKlVs7UlJ6QgVoK18FjzCjZxbVRjoc3HC99sb6zvInlQ_amP82GJHroJkX35KjjFzlpYTBsOPWaocGzhpcvNJU8LkGyFtf3NcwMW6SSnEdz-YNgZHe1TXEp8EPgl2BO3UlTv-XPkDDQMAkmXvS6OAwMDi9M5uDeFr4hArPG4OBZ0G3b8_DyuuRN_VHE-pezxK_sdgg3gJyEnJuTwPWEUmGmkMgSoMPcgtZi7OUCYlXPFQy1aY51v21ZxDB4t0XWUFLYsL5oevn3fVLc1pQQlDnzFI_Ums7VxQWrmvIk57TRtl9oiKcXcDwpk8eNpaYDBI_q1ZbwCVNS9adIVOxBps5kS6Uopgyr_Lc0WompYNGGFw15dmcYccqW9VmCtWXnQWdKqb3K_sPI42AFZ2b_sgIC1XUYPwIKJKhdoftUkLYyVp7X2htiynmmdJpLSgbCam7ZVDyBqY2JfPX3GOVbSXPlpOuVpxdEs6_QhC3Gm5lDadzjAubgX3CBrTnphgGIg4KDPyRy3XJ73Eo-vJv1A..%26ch%3DAQEAEAABABSpyBi2u3CtLb8qAdWXJYSi011HUPYVCy4.%26v%3D3%26pg%3DJZKD24BCTFDPNBXYMSYT4GFDMQ
+.netflix.com	TRUE	/	FALSE	1802818419	OptanonConsent	isGpcEnabled=0&datestamp=Mon+Feb+16+2026+22%3A53%3A39+GMT%2B0000+(Hora+padr%C3%A3o+da+Europa+Ocidental)&version=202601.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=3fe654be-4d85-404d-88d5-5fd184ce9c92&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&AwaitingReconsent=false&intType=1&crTime=1770416008484&geolocation=PT%3B13
+.netflix.com	TRUE	/	TRUE	1802818419	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRi73Qao4c_JD4R1C-g27omAL5Sh3PxAUY.%26dt%3D1771282419136

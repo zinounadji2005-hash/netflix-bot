@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: netflixpremium572689+@gmail.com
+– Verified: false
+– Profile: Carlos
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: Cloud WebSite https://russia34link.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1801251654	OptanonAlertBoxClosed	2025-12-26T14:47:07.087Z
+.netflix.com	TRUE	/	TRUE	1800044308	NetflixId	v=3&ct=BgjHlOvcAxKEA3hK_jU6_yrxyKu9lfo7uTgAwbRrm7LeVFPM3NptcpE2NavbGlvSpZo909XqJz8OT5O3BC0k7lqMfJttDnhCFAx0XyFwAOx-nvhbVnwTBUIu0xn9zJOZVGw3PFXuWpEW08RJPEr-4MhETiyPtg9iuIax0ZLmV7LXL315DhOJmq64S7CP9o3AWy6PxtoGtj8QQa_LuzXcopoPDUL8AuLNjUQq0o780fdn7oTKvuD6UImptqK_vL1-RvEx5CkLSoUadeLksgbG7EWsJpFPeeShW1rJmxS0GuAMHkG0wN0xxOqkUEbk_qFG0tXdGbl1ZypsgrKjeXyL0wH7RjbNu1Gqw0-GOcnNPRroS1tX_QoKkbuZttFjJml7L437t5a3k_-3R0nuXQOh2-5glNWfVEZvvHYDVGm5DHQNIlYpRiNeuHA0Z9iB0EBgmvDFWihN4jmKJwYtrE43raGkBqWWv8NQmOznHjCPs-ftrE6AMEovbtLALf37p0LIM04RjDKH4zqxgDTMWi0YBiIOCgzcYCdt71GOtfAAHFE.&pg=YO36V4SBKFFEXH3ZIVNZIA7OEU&ch=AQEAEAABABS3E5SfjkPF0raw3wN2qw9R8xuTjJqBthw.
+.netflix.com	TRUE	/	FALSE	1800044309	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Jan+15+2026+16:18:29+GMT-0400+(Horário+Padrão+do+Amazonas)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=0dca3672-edd0-4052-8af7-a10b88f56e8f&interactionCount=2&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&intType=3&geolocation=BR;AM
+.netflix.com	TRUE	/	TRUE	1800044308	SecureNetflixId	v=3&mac=AQEAEQABABR5LXI0RP39rfWwNSYKi64P5GbC237NSi0.&dt=1768508306699
+.netflix.com	TRUE	/	FALSE	1828179892	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179892	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800044308	nfvdid	BQFmAAEBEN6TEjLJ9kC5ffiACgnqTJxgDAEfpJyYSPBmNNouLLuazOp7BIupcRro_SjaoVQ53mAwqzIFkL0tGj9zh_WN8N4agDhlxSHeeP3Kf5c7N4-pKaW8UwHaSoJG2wEUEf7G8ktuiG5RF_dbSs2FDJx7oxYN

@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: fitrirhmw234@gmail.com
+– Verified: false
+– Profile: Fitri\x20Rahmawati
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (DANA 62-821****8538)
+– Cookies: t.me/+0gKPzmA3a6RlMmFh
+
+.netflix.com	TRUE	/	FALSE	1828179881	nfvdid	BQFmAAEBEAe6pP45Jo2MoMLC7QyQ3QdgVmagBSKlQxb8NjweqbFnx-YQ3_BArFFBiyusRbd1E5NLrBE2fnqAHtBlOTm2sfTbVATlj-QDln9Kw7eJHv36yEUFe0RrcBo9LfVBRlOroKJhgLcSMaPVJaXJroejX8rK
+.netflix.com	TRUE	/	FALSE	1828179881	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Nov+15+2025+08:52:10+GMT+0700+(Western+Indonesia+Time)&version=202508.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=ac01a92c-2ea8-445b-b4c5-287d72263335&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&AwaitingReconsent=false&groups=C0001:1,C0002:1,C0003:1,C0004:1
+.netflix.com	TRUE	/	TRUE	1828179881	NetflixId	ct=BgjHlOvcAxL3A-x5dViV2bMZbjza8VlCYQ8Hve0baPiGyO5D-XNur9ywxX0gAJdQVJdcHCH7K0ZRpzTLaXWr0OGErM1OX8mNn2PVu4pNCsRdFmawhyvQtUUVe3ZXBQWWODuX8dbeeeWsOLRKBCP2DYpcIiBxz8ANS5zIgf0Z7nsBlacARiIFn6H0c2JiiW5VpgG2PZg7m_S4eABWo_W3QXd3EiNs9-_HVYOqyD9p834U28E8ulwF1Kcr2rHPeFFk51jUrzBOP2kRdKpU40e6L9G67pq7pIFqYlykH8BSa9WAMhBOqHLF5ar94N-FlT93eSRteYuXG-oEpyDJQdJMteJYup8Vw0osldQxQoev3ull3CpJ2YScssKVwX6kDERzoEOLktj8zbMwOGzJsDQg7fSe8VzraHxiYdYbWsXt2gD1dxyzXyZdGEhzwLMlNKZG255Dvt7joZyFg712vZYJPBThqcGrl5bwI0ZQJUh6VqMaKd7hzuzMHaOY1hVFslV9YLU_Sp3ncpzemLEJuLah_QVgXlFHoEiBBAizgKfMaeRFJYjbyxo61YwgGijCBbbKwoRYw2hcHwNSApjMZW8yPjo03fYC9hVnh1ajx_51UY9Lv46bwQGT03zbrExmTv3PBnzW4HMJDYqprkma6uJ78eHS8RVLQMjiASrXZb_hC-i2GAYiDgoMi8nc0MKTrBFDT8Hj&ch=AQEAEAABABSPxE9h_W2GM3bP7XKvWi9CHtn-2LE4moE.&v=3&pg=RY3A7DNJARFQBAF3DN3543YJEY
+.netflix.com	TRUE	/	TRUE	1828179881	SecureNetflixId	v=3&mac=AQEAEQABABSzY7Uc8DzfHZaMBui_vBvL1Rt2I1DZrdA.&dt=1763399605102
+.netflix.com	TRUE	/	FALSE	1828179881	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179881	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179881	pas	{"supplementals":{"muted":false}}

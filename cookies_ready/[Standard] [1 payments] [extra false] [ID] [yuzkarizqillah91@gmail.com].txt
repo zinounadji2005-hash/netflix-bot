@@ -1,0 +1,19 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: yuzkarizqillah91@gmail.com
+– Verified: false
+– Profile: yuzkarizqillah91
+– Plan: Standard
+– Next billing: 5 Januari 2027
+– Extra members: false
+– Country: ID
+– Payments: 1 | MOBILE_WALLET (DANA 62-882****0739)
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1821231435	nfvdid	BQFmAAEBEFmQ3quuzB1iZR3kMp7fwWZgnVLLTwRNPTsYK5IYoIQu5q8a7slhoc7B3YcO82pYd70-aUy0bquGTOFQY9V6OTfsTO59EN5Gx0G0Cesjj7DOVhsmD853HQI7PZM11k908RSDQSPqI9h7anrTecKesQAC
+.netflix.com	TRUE	/	TRUE	1824023734	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKfAx81YoTfT07cjgk0aW8UZAg7OId_1KjRt8zJuPCoFTyk4mgkObCXRZQeDUwZGrMgtF88hEXTwzbdHzMbteB2da2Zq9PypvUmvU42j-85OaXRVoiIc3ec0GB5gnNtsFNGBssaaHniHOitBmKu8130aysXuZBUhVJJuBRfQqE1eIEF-CpuywPuefXTYLuF39TMo4wtDpIjQ0hcy8W0U1Y_uo6FHUfArNi-BFI_FwinuSaKHm44YHcixYH4wajAAFkLtIXeDbBVcoryllhwcqkJWzTXWX250JM0jueb7qZmemy_v4xowc0m2Yvfspgl688LXJ1DioVurBGHTjdnZVpo2V6IWLVBBVon6y6MXwlKGeOKRfwmy0OgYm7o6Y_NrxsU5zX70mTcj3O8UGycW8CtEGvvSp6IiBedv8fRD1Tm7nUNXvDsvtkU56PyKsFUXz-ADcBYWFgYEHDv-RNNy9rUgB24Gyi70gEmPTzew4xjxUUF-DKEn1XgZ5ozw55Kd7grzPRCpPwbcUymbVVaYYaDIb4xkFKwATgLuaXZEhv0QI4YBiIOCgxOFVdWQQNuvo-o2Mk.%26pg%3DKSDDZ4P67ZALNJZ7GTEEWU3KN4%26ch%3DAQEAEAABABSI1dvDYdlp_AxVNynsInec4zxPimlEYYs.
+.netflix.com	TRUE	/	FALSE	1824023727	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Oct+20+2026+16%3A15%3A27+GMT%2B0700+(Western+Indonesia+Time)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=3ac73d8d-a028-472b-b20e-4f615ef1c08a&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1772279735893&isDntEnabled=0&prevHadToken=0&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1824023734	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSDsA7d803jvxhqBg54FsIg8I-oNgCYZz0.%26dt%3D1792487731126
+.netflix.com	TRUE	/	FALSE	1800263725	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800263725	netflix-sans-normal-3-loaded	true

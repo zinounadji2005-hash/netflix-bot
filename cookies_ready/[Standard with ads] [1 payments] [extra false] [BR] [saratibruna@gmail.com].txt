@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: saratibruna@gmail.com
+– Verified: false
+– Profile: Vini
+– Plan: Standard with ads
+– Next billing: 7 de janeiro de 2027
+– Extra members: false
+– Country: BR
+– Payments: 1 | CC (ELO 3231)
+– Cookies: Admin  @ logsETH
+
+.netflix.com	TRUE	/	FALSE	1828482682	OptanonAlertBoxClosed	2026-12-10T23:51:22.529Z
+.netflix.com	TRUE	/	TRUE	1831506747	dsca	true
+.netflix.com	TRUE	/	FALSE	1828482744	nfvdid	BQFmAAEBEB0IX-yIK_Kj99xtVXYnAcxg8JRQ3kXZGmy-A9AoQUnaWhcaAZoeFdeBSGLuB7-0qW6NHd_2rt33Co0LdVFd6ib0xJKnRLcxVIuTT2EtHTT-qqfKnU3USl0zXoW1kxL-frEnuIU47StlV_8nVcoOzvNy
+.netflix.com	TRUE	/	TRUE	1828649488	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSVdL498eLMzOM7ipo4_HbmBNXQ2IEY0V8.%26dt%3D1797113488521
+.netflix.com	TRUE	/	TRUE	1828649488	NetflixId	ct%3DBgjHlOvcAxKyAzM81K3VoI6-b7tXSZjD0wGOPIMb610SUAPWS7vyO_ZOfvSNwOVgWjM0mETedtbOskBNBFLNSZRSl6ZGJRt92T59nq30kUG3QOFxuDgu9g9iM93eGuHDg68tGTxqq93bPXhUS1ccKzFqszaYOr5lGZac-PUExGJlgihuHcHJgBNbK1KdOcUgGQCB3HPVkpu1zZwVMgz0AVctV9AVCd7LoanehShEKmWbWBfE_gnAC6sExidQ_LGJk4mNQlIi6sT7_2oYv9gkhm009YzyZmO_VlQzn685R056QVuQviJO0k4sWsdmdEEbCOjTdenWDDjnfWg7xtnt6ZK3y78RIdjvXWvOKkULV71IgVVMMYHJuqm4_ebfOClM3wljp48xYUNl71w19Or51hfRUQbAF_Vip3-9x7SXhDPsPv6c_efUwIKQ5XGUbOqFz7RaaGvwtuQw6pC5LKqLKpcxNQUTyVq-6_7b-5SAv2jxJFG8t2GTuXHiB8HNKBG8z4aWlKjTv0jtLYllu29BF7Auzp8n0V1hjsL5FSNe2U2cF-T2Tvv1jtJBoyfoO6zY5PwVrmuInx-NMe_TGAYiDgoMyQvtsbKrK3PzE1jt%26ch%3DAQEAEAABABQSqUwZRK7SzIK36UNKezpNfrZV2sUn3g0.%26v%3D3%26pg%3DDTEBOC4HZZDP5COW7AWVTDUIOA
+.netflix.com	TRUE	/	TRUE	1800211161	gsid	1a881039-71ca-40f7-8f0e-21bcebd788bb
+.netflix.com	TRUE	/	FALSE	1828659990	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Dec+12+2026+21%3A06%3A30+GMT-0400+(Hor%C3%A1rio+Padr%C3%A3o+do+Amazonas)&version=202610.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=f8f13971-aa8e-4133-be01-812590f75321&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&fclco=&lastConsentTs=1796946682&intType=3&crTime=1796946683015&geolocation=BR%3BMS&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1804899989	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1804899989	netflix-sans-normal-3-loaded	true

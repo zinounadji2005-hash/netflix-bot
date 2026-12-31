@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: marialeemaciel@hotmail.com
+– Verified: false
+– Profile: P7
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: Admin @logsETH
+
+.netflix.com	TRUE	/	FALSE	1828179884	OptanonAlertBoxClosed	2025-01-18T00:21:10.548Z
+.netflix.com	TRUE	/	FALSE	1828179884	nfvdid	BQFmAAEBEL5kxi73JektrJRvwpuEUH5g3asTdhOZr-z1XjYFPF1N_0xlXkPtksocsAP9ehHf9Eb8cS58nb8V8O3JCAbAOuf-g8xFgC9EjvhjTaeKpckJ942TJeUylNacmLReS9SFjh6tzDJ_jyAHYG4DmROAsVLg
+.netflix.com	TRUE	/	TRUE	1799560715	NetflixId	ct=BgjHlOvcAxLfA0G0INdCQ-fYBdSdXxXpQcHfyD7FPzwDwh_vIIeTOCp7n0TaCIbmcttnIZyiFK0SXt6e729bOX31Yv7BwrEtllyXsgCFk9rd8OaFWjya9_fu41Jp79iCpfHHAi6mpaeJbMj27fYVWrVSUj8_Cvkk0VlmxGhHOyDfoai_H6Jdgjyg5AZd0mQpM4DUqJ34mVJa8YJnfL8gyQManl30RdcRreuwJb0bqrBldwvW9djMiBxgqSt3HZX8WmNVdGtVH2p5rEPljx3ArFrMoR6-wMmzhDmSfEpmK3bspK_EcC5XvnIjLurIF2MwnzGlbgBDRCo9WhiCnP8mfcN2hwQ-5t_1kQUugU-c6MA8ZpOzhIEZ-vwHCi6eCIcBwbVfslRi-lyAkaSuR9GvUKlEuRv0RP_v5jntmnZNb7aOhNECTDOjWTwAXo807bn0uxQfF7wDjl6XcLsEkLViFPXm7dQ48wO4qupcI4FqVZYqEzuEnFnq6BGJDgnjWg7B0VqWUbQuUFM72tJlAdkUu1iWM_-JYY4TfeBp0lQW5G2VaLwec7vAUslNOlYrbY2ZLawxX5bIlBPjA0kJP4lL3mTeh8k9ILotcjdONjxk8H-D2oUnmJSez6mQZZ5EWZTMeU9pIbarweLfGAYiDgoM2gJcoxS3WaFE2VFb&ch=AQEAEAABABQMMRtX2sshowaoTBv8P3_EHGGsr2XkkTU.&v=3&pg=MWYRJUEH4NAIFDUBHSCER5GFDY
+.netflix.com	TRUE	/	TRUE	1799560715	SecureNetflixId	v=3&mac=AQEAEQABABRMhXpX47gTypSv-cqngm78lD8PV81J7ro.&dt=1768024716016
+.netflix.com	TRUE	/	FALSE	1799562543	OptanonConsent	isGpcEnabled=0&datestamp=Sat+Jan+10+2026+03:29:03+GMT-0300+(Hora+padrão+de+Brasília)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=42b7faef-eb8d-4a25-881d-d842de5c57cc&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&AwaitingReconsent=false&intType=3&geolocation=BR;SC
+.netflix.com	TRUE	/	FALSE	1828179884	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179884	netflix-sans-normal-3-loaded	true

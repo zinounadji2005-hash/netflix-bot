@@ -1,0 +1,19 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: wntjd0132@naver.com
+– Verified: false
+– Profile: 박주성
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: KR
+– Payments: 1 | MOBILE_WALLET (KAKAOPAY wn****132@naver.com)
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	FALSE	1801332106	nfvdid	BQFmAAEBEB2mSgkF6WxogwYYm94G4ylg4Y2HnJxvSJOqLg-r_zrdbbXGV4eWCKAmnF_Vv5E7UzIhBz57qnVUOYsQy4JS4FlilVBSmPjhEqXyS4aQkF2dU3rj8xbv6dlasd19MS9U2cByv5o1S0U4sTuyh1PKZQte
+.netflix.com	TRUE	/	TRUE	1826893979	NetflixId	ct%3DBgjHlOvcAxKGBNM1S_3ui4YdrHloDj4EbMC3d9hl-18h7ApyCxJ2udy6cCRwU1OI6_vzfWpRSx_rQvokwemt8_YSvB8TbUnXl18kNyeGbexlH5bNOEjagbBKVIeIMObmPzGxBCBuWJlcvo8cONFUxQ5-Swv-Fw6KX2OmCHgDYn6Ahz_UUlo1sxl3HVnnF7PEfXwJjxk4seBULMfVbtBv_fK6gLKO9nAJsfNNMzfHUAPmBsLq7ZXgWeyu2aEzkj8LB_E-ddSUyjanyZBD0II1pfNqrgmLBLq_thS4k-Y8u9KwWUTHXHMYcwm_VFx-3GFuzlHI9XpDOc73XvdWDn7Jd7zVTE6TJfUlxdZhvgHIL5PUqLJlJXDqAAlcVHsx149WTgiIiHy80E2FQIw2R_IiI4qokSu6AUhslxHetUB9JdOZ6OfTNhI1gsYkVwLr_ytFUl6TIO3o6_vLk3TG-NQHNTa497bQxQgxPHTSdcNreZxLuwDnyl-CU8S5U31-IxNvybtZVIaKcksm6odrITP1EYalkwrusBGSQRwDUVKqcteGO90rrPfpHeoKJzQ4XHkc8JJfiGPhAelK34wn65GHroqZ2Tu5iLFoxsdpiDER8DMProefuktK8bO80P-JNeJlW4M_zdxjROeFIOs-ATF8iIbqD2BhY4iCYgN66Xc3xrcGStC2vSK_ZpCwh8NHIwWoGAYiDgoMcF4KadQl1v-78N7i%26ch%3DAQEAEAABABQBoJ4M1IPCNYEFtnAtg0xbiP1MhOViGmg.%26v%3D3%26pg%3D2QXB4HNI4VE2ZKXFY3R3SNVIFA
+.netflix.com	TRUE	/	FALSE	1826893986	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Nov+22+2026+23%3A33%3A06+GMT%2B0900+(%ED%95%9C%EA%B5%AD+%ED%91%9C%EC%A4%80%EC%8B%9C)&version=202609.2.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=79255533-dc95-4db4-8a40-e1f1614cc5d4&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1769796079399&AwaitingReconsent=false&isDntEnabled=0&prevHadToken=0
+.netflix.com	TRUE	/	TRUE	1826893979	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABQSO7MdtSxV9QldsiMkfm_hZ0Tn3gtrjv8.%26dt%3D1795357979746
+.netflix.com	TRUE	/	FALSE	1803133983	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803133983	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Afalse%7D%7D

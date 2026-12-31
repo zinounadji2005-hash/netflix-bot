@@ -1,0 +1,22 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: Kauacampelo808@gmail.com
+– Verified: false
+– Profile: Kaua\x20campelo
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 1 | DC (VISA 4359)
+– Cookies: https://russia34.eth (Use Brave browser)
+
+.netflix.com	TRUE	/	FALSE	1808783704	OptanonAlertBoxClosed	2026-04-26T23:55:04.422Z
+.netflix.com	TRUE	/	FALSE	1808783724	nfvdid	BQFmAAEBEL3_GPZCFgU9TwzIkCt3VwhgZ5jx4cfBTKWlcF4v3YueH_VoTYXAPfwu49RIPxIxrnwmzsXP2mFyC1RLY3ZVmRK5Q7gVAeHk1XdH4osIffsZrUzBp1jaMdo6Ct480D1lLGgRQuRYu3eEWUQ35AocQVbb
+.netflix.com	TRUE	/	FALSE	1816743809	OptanonConsent	isGpcEnabled=0&datestamp=Tue+Jul+28+2026+00%3A03%3A29+GMT-0300+(Hora+padr%C3%A3o+de+Bras%C3%ADlia)&version=202604.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=eaebdefc-52d6-4a23-a71a-2b6c734e0c9c&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&intType=3&crTime=1777247704881&geolocation=BR%3BMA&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1824998191	nap	BgiJv-vcAxJJQ3kkrFM4YtO7yo2G3lnmXEHF1A7-vtSB6z-1QsNNFlam-pWRscZjjHwXsGlKSkCjlc9mIOnh0FbSASwMPjwefJnYlp7uW4mmARgGIg4KDGK_I37eMPNUIrNfWQ..
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1801248999	pas	%7B%22supplementals%22%3A%7B%22muted%22%3Atrue%7D%7D
+.netflix.com	TRUE	/	TRUE	1822056600	NetflixId	ct%3DBgjHlOvcAxKKBN9CVPKtiWac0WbepE3dMQFyBtcacWKFjZjYWh1yjrIkG-vCtLIOKHGWp6fjFG6cXf_8DcWLLPqsr4rnCDQ97WQLD8JoQEQ6zT5bUv2DWgkWJQUI0qWyhMiu2GzMMiX_zQi8Z4iNRpS0_ct8r_v8c9YWLlNnPu5q8M-B9i2OUEcvLVzLZoctT7nkHhBRcznL1dH2Vw8kuwV_Kd4JnVq36Kr-C3K9W8Q9_HO1wB-3Vk2jnFpalF8gBbsTybhFbLo8XJELnGbTYoa4y9X_zxbf_HrsB1CvJACxS595IaWAb3g4_MSYMFajW81jSuzHb97-0OpILdCWekmFt5KRhIeym-OVVlfXixDJP6LcQyvubwH_JxxHcF3W1jT9myHA7NWweF7kVpqqONYzkeBToRne4ZRazkUutWMdK7t4ZoHosC80nWgwCpqh1zZLwU_tf48fnxxGpbmOgYO58rtztD6nZqSBaf9Wt3-4e1eYz5x7ZWCMtQxBjwa0N2J6XTePGX65slBI2JFXm_mIQ2wVgg8JGH8NKYQk-lurejHxlDrnq6ZQo4Ycd1O2fqtc3Yzc636vUx-nX2RmUAGRlnFT_zUkiXhIHGW54st55hEocJJAYEcMhJ1Lt_wm8wvELATj1OqXuMk0qLfYaIf9Ibnphnf-rw8k-zBILVa_g77HLJSoSvlCycGd2jmihHmOvRgGIg4KDMekxc4Y27PEAwIz5A..%26ch%3DAQEAEAABABRFHP6jBr38lle2pB2cn9Tw6j171NTfgVw.%26v%3D3%26pg%3DGTYFU54MUNEP3KLUHYUPQPJEFY
+.netflix.com	TRUE	/	TRUE	1822056600	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABRVFc-igSff8FAgbDfR-NGnSWdHVBzXQHc.%26dt%3D1790520597173

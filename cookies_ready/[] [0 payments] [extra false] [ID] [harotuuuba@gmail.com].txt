@@ -1,0 +1,21 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: harotuuuba@gmail.com
+– Verified: false
+– Profile: harotuuuba
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: ID
+– Payments: 0
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	TRUE	1801248999	gsid	40ea8617-3eb6-45b2-90b7-52a853f472df
+.netflix.com	TRUE	/	TRUE	1826870154	NetflixId	v%3D3%26ct%3DBgjHlOvcAxKWAys1oz0CcQMx5_hsoq-QQlmcTcl_CyiaV25WuC6QecdRHemDvtLLYe0pPOyTrWBgL0wZp8HLA9Tv1HKXHQ0dU7fkjk_YoVgoZU79mnvUry1j2pivp26dhD5LIR453CvMr07LO5T-JWW_sscmtFn7k1O716AvkZzUwNsoAUJ6QgnGBqPPGu2hFEVIRtDjzbrZ69Yns-_tKUdU-iH8Ikmh1R7uZQUvrdIoMRm2J42yeb_a7EP3TfPm1kGgDtlnyHjvVcqznAGdHFm8iYcBSALyTYPPusqD8VqwmBdSoQIy1OcTv8178ljIsq9XAG7fccZn2gPD7HNYgRT2OERT3JkevBLKAWnf6jl5CEuVOFeIALeJY5_CZTv7HvI7BfQsvo7wznuZfpXS0Gy9TvS5JC_QFhmLT_jV0Qa7935FiNSumO9DgugJdLkHFZEo2OdRAuG9Oh5dKQrqgkV5RWgY5I6ThLJ9UXBjI-hVz0Dieb7_Qec0j2SWgRsgY1_C6ijZU2lRgbWVrMEhEH830XGYzxig3pBqSxOlfrQYBiIOCgxpXG7QqLVdgBCKlAU.%26pg%3DZ42NQDITPBHHTCVQAFAEH572NE%26ch%3DAQEAEAABABS4NBAzDU9pJOQGx_wDvJeIEmjrYwZ_Hug.
+.netflix.com	TRUE	/	TRUE	1826870154	SecureNetflixId	v%3D3%26mac%3DAQEAEQABABSwWEp5L0IlVil_8WPw2AquNE11FZLKnnc.%26dt%3D1795334157545
+.netflix.com	TRUE	/	FALSE	1826870154	nfvdid	BQFmAAEBEOITVC4N2fYENL9KIDLqtlNgqf4byootm8C2oMRzZzV1PM2CtXoGT6S7tNucGCE8uHrHrLV1PddDMhaI8vaKZTmjtEmvOXIulJq6IiYhpaysQByBdOEGTptDkbeT6EQV5y3hzecsB87y0wx0D5a_YB9G
+.netflix.com	TRUE	/	FALSE	1826870171	OptanonConsent	isGpcEnabled=0&datestamp=Sun+Nov+22+2026+14%3A56%3A11+GMT%2B0700+(Western+Indonesia+Time)&version=202609.2.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=54df1d93-2aed-4b81-ad36-3b4c487a0afd&interactionCount=1&isAnonUser=1&prevHadToken=0&landingPath=NotLandingPage&groups=C0001%3A1%2CC0002%3A1%2CC0003%3A1%2CC0004%3A1&crTime=1795334108888&AwaitingReconsent=false
+.netflix.com	TRUE	/	FALSE	1801248999	flwssn	bf2a7f22-eb5f-4cda-ade4-3819914b19fa
+.netflix.com	TRUE	/	FALSE	1803110170	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1803110170	netflix-sans-normal-3-loaded	true

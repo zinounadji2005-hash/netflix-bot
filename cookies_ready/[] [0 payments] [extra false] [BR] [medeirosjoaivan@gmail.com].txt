@@ -1,0 +1,20 @@
+Valid Cookie / Every day!
+https://russia34.eth (Use Brave browser)
+
+– Email: medeirosjoaivan@gmail.com
+– Verified: false
+– Profile: medeirosjoaivan
+– Plan: 
+– Next billing: 
+– Extra members: false
+– Country: BR
+– Payments: 0
+– Cookies: @logsETH
+
+.netflix.com	TRUE	/	FALSE	1799462114	OptanonAlertBoxClosed	2026-01-09T02:35:14.075Z
+.netflix.com	TRUE	/	TRUE	1800668033	NetflixId	v=3&ct=BgjHlOvcAxKCAzJGh8MjJqYjir68QtN--AolrDJ4-SATqjjfn-gbL2EMExdOd8Ng9MM8rfUobLUCrkOk2JbuTIPKGZfuy2uwTNMdi2UaJpZvzsil6usyNd-aJ3dVZ2KatReXN7bGhKhxNWLyraQmthTaL7n-5kefahgq4-1TvtlMKqIzoIBJxQEcRGC1Ei3YevAmoUsRR_PoZjH147QclbECrZoEqMJgJt3E9lmi7f91_cgOk0fTKP8TJT4wFcxft9m3dXdiYGeSfCcX6F7_S3PyVD3FvPIvnUydkT5s9NeTXqHKfu__629mlR9vQgSp9oqO07IZnSi4VI2VFquhHCy8ItASXQuRAImlVGQgmp67YgVzjW6blRNztFFK2sioukiOS5WSmTyv5kbodDt9dKfa81CBVGlFxCa1YXTGyQLSEaOLgj6Om75UQGxJsUD6-6Kx1HG8wDa_b8S_RA9d1ZkNr4OZBfrw210zSim12I5qoafmECvSXkcr9JsqJkHf-uyUUP4yD8twCtmvGAYiDgoM68CjYPHKNxOrjLWV&pg=MBPYZGTSEVEBJBT2EC6MP4CV4U&ch=AQEAEAABABRFxwF5-FiGN1D4HgxbssFwdQi11P-C2ZI.
+.netflix.com	TRUE	/	FALSE	1800668034	OptanonConsent	isGpcEnabled=0&datestamp=Thu+Jan+22+2026+22:33:54+GMT-0300+(Horário+Padrão+de+Brasília)&version=202512.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=72c7decb-03a9-4fab-8b80-bc15af85cc46&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0001:1,C0002:1,C0003:1,C0004:1&intType=3&geolocation=BR;MA&AwaitingReconsent=false
+.netflix.com	TRUE	/	TRUE	1800668033	SecureNetflixId	v=3&mac=AQEAEQABABSoNZN1P07YeQFPqxGun3m4Rwz72zk4aJE.&dt=1769132033958
+.netflix.com	TRUE	/	FALSE	1828179889	netflix-sans-bold-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1828179889	netflix-sans-normal-3-loaded	true
+.netflix.com	TRUE	/	FALSE	1800668033	nfvdid	BQFmAAEBEHLSxjwulAX0W0sWu1WYhAhgQacU3QSbzeFIg7lGnKHRY0RSkbnVoG4kb88Vt9tO9Etd2SSuf3l92pa0X3D6QsatEBipJZ7y3-Wr2P11MlNF7rpJ_f1PMe16xJJMRheLrWyFZ4srabAa0A8Zq-b-Ikmq
